@@ -1,0 +1,1500 @@
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 0.4375 Fl/B
+DataMoved: 5000 MB
+ time: 5.24854 ms memory_bandwidth: 930.317 GB/s flops: 437.028 GFl/s
+ time: 5.18963 ms memory_bandwidth: 940.878 GB/s flops: 441.989 GFl/s
+ time: 5.20189 ms memory_bandwidth: 938.662 GB/s flops: 440.948 GFl/s
+ time: 5.20397 ms memory_bandwidth: 938.286 GB/s flops: 440.771 GFl/s
+ time: 5.20806 ms memory_bandwidth: 937.548 GB/s flops: 440.425 GFl/s
+ time: 5.21011 ms memory_bandwidth: 937.18 GB/s flops: 440.252 GFl/s
+ time: 5.20294 ms memory_bandwidth: 938.471 GB/s flops: 440.858 GFl/s
+ time: 5.21114 ms memory_bandwidth: 936.996 GB/s flops: 440.165 GFl/s
+ time: 5.19987 ms memory_bandwidth: 939.026 GB/s flops: 441.119 GFl/s
+ time: 5.18758 ms memory_bandwidth: 941.25 GB/s flops: 442.163 GFl/s
+ time: 5.18758 ms memory_bandwidth: 941.25 GB/s flops: 442.163 GFl/s
+ time: 5.21626 ms memory_bandwidth: 936.076 GB/s flops: 439.733 GFl/s
+ time: 5.18963 ms memory_bandwidth: 940.878 GB/s flops: 441.989 GFl/s
+ time: 5.19475 ms memory_bandwidth: 939.951 GB/s flops: 441.553 GFl/s
+ time: 5.19987 ms memory_bandwidth: 939.026 GB/s flops: 441.119 GFl/s
+ time: 5.19373 ms memory_bandwidth: 940.136 GB/s flops: 441.64 GFl/s
+ time: 5.19885 ms memory_bandwidth: 939.211 GB/s flops: 441.205 GFl/s
+ time: 5.19066 ms memory_bandwidth: 940.693 GB/s flops: 441.902 GFl/s
+ time: 5.20192 ms memory_bandwidth: 938.656 GB/s flops: 440.945 GFl/s
+ time: 5.19987 ms memory_bandwidth: 939.026 GB/s flops: 441.119 GFl/s
+ time: 5.19782 ms memory_bandwidth: 939.396 GB/s flops: 441.292 GFl/s
+ time: 5.21216 ms memory_bandwidth: 936.812 GB/s flops: 440.079 GFl/s
+ time: 5.18758 ms memory_bandwidth: 941.25 GB/s flops: 442.163 GFl/s
+ time: 5.20294 ms memory_bandwidth: 938.471 GB/s flops: 440.858 GFl/s
+ time: 5.21114 ms memory_bandwidth: 936.996 GB/s flops: 440.165 GFl/s
+ time: 5.19987 ms memory_bandwidth: 939.026 GB/s flops: 441.119 GFl/s
+ time: 5.2009 ms memory_bandwidth: 938.841 GB/s flops: 441.032 GFl/s
+ time: 5.21011 ms memory_bandwidth: 937.18 GB/s flops: 440.252 GFl/s
+ time: 5.20602 ms memory_bandwidth: 937.917 GB/s flops: 440.598 GFl/s
+ time: 5.20294 ms memory_bandwidth: 938.471 GB/s flops: 440.858 GFl/s
+ time: 5.2009 ms memory_bandwidth: 938.841 GB/s flops: 441.032 GFl/s
+ time: 5.18656 ms memory_bandwidth: 941.436 GB/s flops: 442.251 GFl/s
+ time: 5.19373 ms memory_bandwidth: 940.136 GB/s flops: 441.64 GFl/s
+ time: 5.21216 ms memory_bandwidth: 936.812 GB/s flops: 440.079 GFl/s
+ time: 5.18349 ms memory_bandwidth: 941.994 GB/s flops: 442.513 GFl/s
+ time: 5.19677 ms memory_bandwidth: 939.586 GB/s flops: 441.382 GFl/s
+ time: 5.2183 ms memory_bandwidth: 935.709 GB/s flops: 439.56 GFl/s
+ time: 5.19885 ms memory_bandwidth: 939.211 GB/s flops: 441.205 GFl/s
+ time: 5.2009 ms memory_bandwidth: 938.841 GB/s flops: 441.032 GFl/s
+ time: 5.20192 ms memory_bandwidth: 938.656 GB/s flops: 440.945 GFl/s
+ time: 5.21318 ms memory_bandwidth: 936.628 GB/s flops: 439.992 GFl/s
+ time: 5.18349 ms memory_bandwidth: 941.994 GB/s flops: 442.513 GFl/s
+ time: 5.19373 ms memory_bandwidth: 940.136 GB/s flops: 441.64 GFl/s
+ time: 5.2009 ms memory_bandwidth: 938.841 GB/s flops: 441.032 GFl/s
+ time: 5.20499 ms memory_bandwidth: 938.102 GB/s flops: 440.685 GFl/s
+ time: 5.21523 ms memory_bandwidth: 936.26 GB/s flops: 439.819 GFl/s
+ time: 5.19066 ms memory_bandwidth: 940.693 GB/s flops: 441.902 GFl/s
+ time: 5.19782 ms memory_bandwidth: 939.396 GB/s flops: 441.292 GFl/s
+ time: 5.20192 ms memory_bandwidth: 938.656 GB/s flops: 440.945 GFl/s
+ time: 5.19168 ms memory_bandwidth: 940.507 GB/s flops: 441.815 GFl/s
+[AVG] flops_intensity: 0.4375 Fl/B  memory_bandwidth: 938.806 GB/s  flops: 441.015 GFl/s
+[MEDIAN] flops_intensity: 0.4375 Fl/B  memory_bandwidth: 938.841 GB/s  flops: 441.032 GFl/s
+[MAX] flops_intensity: 0.4375 Fl/B  memory_bandwidth: 941.994 GB/s  flops: 442.513 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 0.6875 Fl/B
+DataMoved: 5000 MB
+ time: 5.01478 ms memory_bandwidth: 973.684 GB/s flops: 718.771 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 725.325 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 725.624 GFl/s
+ time: 4.9633 ms memory_bandwidth: 983.784 GB/s flops: 726.227 GFl/s
+ time: 4.99405 ms memory_bandwidth: 977.726 GB/s flops: 721.755 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 725.175 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 726.372 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 725.026 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 725.175 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 725.773 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 725.923 GFl/s
+ time: 4.96835 ms memory_bandwidth: 982.783 GB/s flops: 725.488 GFl/s
+ time: 4.96224 ms memory_bandwidth: 983.994 GB/s flops: 726.382 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 725.175 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 726.822 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 726.073 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 725.175 GFl/s
+ time: 4.9817 ms memory_bandwidth: 980.151 GB/s flops: 723.545 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 725.773 GFl/s
+ time: 4.97971 ms memory_bandwidth: 980.541 GB/s flops: 723.833 GFl/s
+ time: 4.96534 ms memory_bandwidth: 983.379 GB/s flops: 725.928 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 727.273 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 725.474 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 724.578 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 722.941 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 726.073 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 725.175 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 725.325 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 726.372 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 724.727 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 723.387 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 726.372 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 723.238 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 726.222 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 726.073 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 725.773 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 724.578 GFl/s
+ time: 4.97661 ms memory_bandwidth: 981.153 GB/s flops: 724.285 GFl/s
+ time: 4.97763 ms memory_bandwidth: 980.951 GB/s flops: 724.135 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 725.923 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 725.026 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 723.684 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 725.325 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 726.222 GFl/s
+ time: 4.97766 ms memory_bandwidth: 980.945 GB/s flops: 724.131 GFl/s
+ time: 4.95411 ms memory_bandwidth: 985.608 GB/s flops: 727.573 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 726.073 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 724.876 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 725.773 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 726.222 GFl/s
+[AVG] flops_intensity: 0.6875 Fl/B  memory_bandwidth: 982.343 GB/s  flops: 725.163 GFl/s
+[MEDIAN] flops_intensity: 0.6875 Fl/B  memory_bandwidth: 982.663 GB/s  flops: 725.399 GFl/s
+[MAX] flops_intensity: 0.6875 Fl/B  memory_bandwidth: 985.608 GB/s  flops: 727.573 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 0.9375 Fl/B
+DataMoved: 5000 MB
+ time: 5.00621 ms memory_bandwidth: 975.352 GB/s flops: 981.821 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 989.487 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 989.487 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 989.487 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 990.303 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 986.842 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 988.875 GFl/s
+ time: 4.95504 ms memory_bandwidth: 985.423 GB/s flops: 991.96 GFl/s
+ time: 4.96637 ms memory_bandwidth: 983.176 GB/s flops: 989.697 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 988.875 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 986.639 GFl/s
+ time: 4.96944 ms memory_bandwidth: 982.568 GB/s flops: 989.085 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 991.531 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 989.283 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 990.917 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 990.508 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 991.941 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 991.736 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 991.326 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 989.895 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 986.234 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 990.712 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 990.508 GFl/s
+ time: 4.97245 ms memory_bandwidth: 981.974 GB/s flops: 988.487 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 990.712 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 987.248 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 990.099 GFl/s
+ time: 4.96733 ms memory_bandwidth: 982.986 GB/s flops: 989.506 GFl/s
+ time: 4.97971 ms memory_bandwidth: 980.541 GB/s flops: 987.045 GFl/s
+ time: 4.97456 ms memory_bandwidth: 981.557 GB/s flops: 988.067 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 987.858 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 986.437 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 991.941 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 988.671 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 988.264 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 988.875 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 990.917 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 991.326 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 991.736 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 990.917 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 992.556 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 991.531 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 989.691 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 991.531 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 988.468 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 990.099 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 990.917 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 989.691 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 988.264 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 988.875 GFl/s
+[AVG] flops_intensity: 0.9375 Fl/B  memory_bandwidth: 983.017 GB/s  flops: 989.537 GFl/s
+[MEDIAN] flops_intensity: 0.9375 Fl/B  memory_bandwidth: 983.169 GB/s  flops: 989.691 GFl/s
+[MAX] flops_intensity: 0.9375 Fl/B  memory_bandwidth: 986.016 GB/s  flops: 992.556 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 1.1875 Fl/B
+DataMoved: 5000 MB
+ time: 5.02122 ms memory_bandwidth: 972.436 GB/s flops: 1239.92 GFl/s
+ time: 4.96944 ms memory_bandwidth: 982.568 GB/s flops: 1252.84 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 1255.94 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 1253.35 GFl/s
+ time: 4.96637 ms memory_bandwidth: 983.176 GB/s flops: 1253.62 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1255.16 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 1253.87 GFl/s
+ time: 4.95309 ms memory_bandwidth: 985.812 GB/s flops: 1256.98 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1255.42 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1254.13 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1251.8 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 1252.58 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 1254.64 GFl/s
+ time: 4.97149 ms memory_bandwidth: 982.163 GB/s flops: 1252.33 GFl/s
+ time: 4.95411 ms memory_bandwidth: 985.608 GB/s flops: 1256.72 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1255.42 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 1254.64 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 1253.87 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 1249.74 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 1252.83 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 1253.09 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 1250 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 1252.83 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1251.8 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1251.8 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1255.16 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 1252.06 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 1255.68 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 1251.54 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 1256.46 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1254.13 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 1254.9 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 1255.68 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 1253.35 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1254.13 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 1257.24 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1255.42 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 1252.32 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 1252.83 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 1252.06 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 1253.61 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 1253.61 GFl/s
+ time: 4.97354 ms memory_bandwidth: 981.759 GB/s flops: 1251.81 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1251.8 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 1254.38 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 1253.61 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 1253.35 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1254.13 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 1252.32 GFl/s
+ time: 4.94899 ms memory_bandwidth: 986.628 GB/s flops: 1258.02 GFl/s
+[AVG] flops_intensity: 1.1875 Fl/B  memory_bandwidth: 983.083 GB/s  flops: 1253.5 GFl/s
+[MEDIAN] flops_intensity: 1.1875 Fl/B  memory_bandwidth: 983.169 GB/s  flops: 1253.61 GFl/s
+[MAX] flops_intensity: 1.1875 Fl/B  memory_bandwidth: 986.628 GB/s  flops: 1258.02 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 1.4375 Fl/B
+DataMoved: 5000 MB
+ time: 5.00259 ms memory_bandwidth: 976.056 GB/s flops: 1506.55 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 1515.03 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 1515.96 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 1519.09 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1515.34 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1519.72 GFl/s
+ time: 4.95619 ms memory_bandwidth: 985.194 GB/s flops: 1520.65 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 1516.9 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 1521.92 GFl/s
+ time: 4.94899 ms memory_bandwidth: 986.628 GB/s flops: 1522.86 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+ time: 4.94797 ms memory_bandwidth: 986.832 GB/s flops: 1523.18 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 1521.92 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1519.72 GFl/s
+ time: 4.95411 ms memory_bandwidth: 985.608 GB/s flops: 1521.29 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 1520.98 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 1516.59 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 1518.47 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 1517.84 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 1521.92 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1518.15 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 1516.9 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 1518.47 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 1520.35 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 1519.72 GFl/s
+ time: 4.95411 ms memory_bandwidth: 985.608 GB/s flops: 1521.29 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 1520.03 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 1519.09 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 1515.03 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 1517.84 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 1514.4 GFl/s
+ time: 4.96333 ms memory_bandwidth: 983.778 GB/s flops: 1518.47 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 1518.78 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 1516.9 GFl/s
+ time: 4.95104 ms memory_bandwidth: 986.22 GB/s flops: 1522.23 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 1513.78 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 1517.21 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 1520.03 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 1520.03 GFl/s
+ time: 4.97152 ms memory_bandwidth: 982.157 GB/s flops: 1515.96 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 1515.34 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 1516.28 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 1520.35 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 1518.15 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 1517.84 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 1519.41 GFl/s
+[AVG] flops_intensity: 1.4375 Fl/B  memory_bandwidth: 983.8 GB/s  flops: 1518.5 GFl/s
+[MEDIAN] flops_intensity: 1.4375 Fl/B  memory_bandwidth: 984.184 GB/s  flops: 1519.09 GFl/s
+[MAX] flops_intensity: 1.4375 Fl/B  memory_bandwidth: 986.832 GB/s  flops: 1523.18 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 2.6875 Fl/B
+DataMoved: 5000 MB
+ time: 5.0327 ms memory_bandwidth: 970.217 GB/s flops: 2799.74 GFl/s
+ time: 4.99098 ms memory_bandwidth: 978.328 GB/s flops: 2823.14 GFl/s
+ time: 4.99302 ms memory_bandwidth: 977.927 GB/s flops: 2821.99 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 2828.37 GFl/s
+ time: 4.9889 ms memory_bandwidth: 978.736 GB/s flops: 2824.32 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 2830.11 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 2826.04 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 2828.95 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 2827.78 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 2832.44 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 2828.37 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 2827.2 GFl/s
+ time: 4.9879 ms memory_bandwidth: 978.931 GB/s flops: 2824.88 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 2827.78 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 2828.37 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 2827.78 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 2827.2 GFl/s
+ time: 4.97763 ms memory_bandwidth: 980.951 GB/s flops: 2830.71 GFl/s
+ time: 4.99302 ms memory_bandwidth: 977.927 GB/s flops: 2821.99 GFl/s
+ time: 4.97462 ms memory_bandwidth: 981.544 GB/s flops: 2832.42 GFl/s
+ time: 4.97766 ms memory_bandwidth: 980.945 GB/s flops: 2830.69 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 2827.78 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 2835.94 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 2824.3 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 2836.53 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 2835.94 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 2823.72 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 2827.78 GFl/s
+ time: 4.98688 ms memory_bandwidth: 979.132 GB/s flops: 2825.46 GFl/s
+ time: 4.98902 ms memory_bandwidth: 978.711 GB/s flops: 2824.25 GFl/s
+ time: 4.99296 ms memory_bandwidth: 977.939 GB/s flops: 2822.02 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 2833.02 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 2832.44 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 2823.72 GFl/s
+ time: 5.00016 ms memory_bandwidth: 976.531 GB/s flops: 2817.96 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 2835.36 GFl/s
+ time: 4.99405 ms memory_bandwidth: 977.726 GB/s flops: 2821.41 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 2826.62 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 2833.02 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 2826.04 GFl/s
+ time: 4.99507 ms memory_bandwidth: 977.526 GB/s flops: 2820.83 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 2827.2 GFl/s
+ time: 4.99702 ms memory_bandwidth: 977.144 GB/s flops: 2819.73 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 2830.11 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 2827.2 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 2822.56 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 2827.2 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 2831.28 GFl/s
+ time: 4.98285 ms memory_bandwidth: 979.924 GB/s flops: 2827.75 GFl/s
+ time: 4.98797 ms memory_bandwidth: 978.918 GB/s flops: 2824.85 GFl/s
+[AVG] flops_intensity: 2.6875 Fl/B  memory_bandwidth: 979.612 GB/s  flops: 2826.85 GFl/s
+[MEDIAN] flops_intensity: 2.6875 Fl/B  memory_bandwidth: 979.735 GB/s  flops: 2827.2 GFl/s
+[MAX] flops_intensity: 2.6875 Fl/B  memory_bandwidth: 982.967 GB/s  flops: 2836.53 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 3.9375 Fl/B
+DataMoved: 5000 MB
+ time: 5.03021 ms memory_bandwidth: 970.698 GB/s flops: 4103.97 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 4142.18 GFl/s
+ time: 4.98685 ms memory_bandwidth: 979.138 GB/s flops: 4139.66 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 4143.88 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 4143.88 GFl/s
+ time: 4.98477 ms memory_bandwidth: 979.547 GB/s flops: 4141.38 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 4148.15 GFl/s
+ time: 4.97456 ms memory_bandwidth: 981.557 GB/s flops: 4149.88 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 4142.18 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 4151.56 GFl/s
+ time: 4.97971 ms memory_bandwidth: 980.541 GB/s flops: 4145.59 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 4153.28 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 4149 GFl/s
+ time: 4.9879 ms memory_bandwidth: 978.931 GB/s flops: 4138.78 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 4135.38 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 4141.33 GFl/s
+ time: 4.99712 ms memory_bandwidth: 977.125 GB/s flops: 4131.15 GFl/s
+ time: 4.9879 ms memory_bandwidth: 978.931 GB/s flops: 4138.78 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 4142.18 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 4141.33 GFl/s
+ time: 4.98688 ms memory_bandwidth: 979.132 GB/s flops: 4139.63 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 4137.93 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 4137.93 GFl/s
+ time: 4.99088 ms memory_bandwidth: 978.347 GB/s flops: 4136.31 GFl/s
+ time: 4.97875 ms memory_bandwidth: 980.73 GB/s flops: 4146.39 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 4149 GFl/s
+ time: 4.97862 ms memory_bandwidth: 980.755 GB/s flops: 4146.5 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 4148.15 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 4148.15 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 4142.18 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 4151.56 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 4150.71 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 4149 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 4144.74 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 4146.44 GFl/s
+ time: 4.97971 ms memory_bandwidth: 980.541 GB/s flops: 4145.59 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 4143.88 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 4141.33 GFl/s
+ time: 5.00019 ms memory_bandwidth: 976.525 GB/s flops: 4128.61 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 4143.88 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 4148.15 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 4137.93 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 4140.48 GFl/s
+ time: 4.98074 ms memory_bandwidth: 980.34 GB/s flops: 4144.74 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 4141.33 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 4143.88 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 4154.99 GFl/s
+ time: 4.99098 ms memory_bandwidth: 978.328 GB/s flops: 4136.23 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 4141.33 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 4143.03 GFl/s
+[AVG] flops_intensity: 3.9375 Fl/B  memory_bandwidth: 979.851 GB/s  flops: 4142.67 GFl/s
+[MEDIAN] flops_intensity: 3.9375 Fl/B  memory_bandwidth: 980.037 GB/s  flops: 4143.46 GFl/s
+[MAX] flops_intensity: 3.9375 Fl/B  memory_bandwidth: 982.764 GB/s  flops: 4154.99 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 5.1875 Fl/B
+DataMoved: 5000 MB
+ time: 5.028 ms memory_bandwidth: 971.124 GB/s flops: 5409.2 GFl/s
+ time: 4.99507 ms memory_bandwidth: 977.526 GB/s flops: 5444.85 GFl/s
+ time: 4.99712 ms memory_bandwidth: 977.125 GB/s flops: 5442.62 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 5448.21 GFl/s
+ time: 4.97254 ms memory_bandwidth: 981.955 GB/s flops: 5469.52 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 5456.04 GFl/s
+ time: 4.9879 ms memory_bandwidth: 978.931 GB/s flops: 5452.68 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 5467.27 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 5462.77 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 5465.02 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 5458.28 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 5448.21 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 5456.04 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 5475.16 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 5459.4 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 5438.17 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 5459.4 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 5448.21 GFl/s
+ time: 4.99814 ms memory_bandwidth: 976.925 GB/s flops: 5441.51 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 5458.28 GFl/s
+ time: 5.02374 ms memory_bandwidth: 971.947 GB/s flops: 5413.78 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 5466.15 GFl/s
+ time: 4.99302 ms memory_bandwidth: 977.927 GB/s flops: 5447.09 GFl/s
+ time: 4.98381 ms memory_bandwidth: 979.735 GB/s flops: 5457.16 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 5448.21 GFl/s
+ time: 5.01248 ms memory_bandwidth: 974.131 GB/s flops: 5425.95 GFl/s
+ time: 5.00326 ms memory_bandwidth: 975.925 GB/s flops: 5435.94 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 5465.02 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 5450.44 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 5467.27 GFl/s
+ time: 4.9705 ms memory_bandwidth: 982.359 GB/s flops: 5471.78 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 5458.28 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 5458.28 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 5438.17 GFl/s
+ time: 4.99712 ms memory_bandwidth: 977.125 GB/s flops: 5442.62 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 5438.17 GFl/s
+ time: 4.98582 ms memory_bandwidth: 979.339 GB/s flops: 5454.95 GFl/s
+ time: 4.97766 ms memory_bandwidth: 980.945 GB/s flops: 5463.9 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 5451.56 GFl/s
+ time: 4.98685 ms memory_bandwidth: 979.138 GB/s flops: 5453.83 GFl/s
+ time: 4.97971 ms memory_bandwidth: 980.541 GB/s flops: 5461.65 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 5465.02 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 5454.92 GFl/s
+ time: 4.96538 ms memory_bandwidth: 983.372 GB/s flops: 5477.42 GFl/s
+ time: 5.00019 ms memory_bandwidth: 976.525 GB/s flops: 5439.28 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 5454.92 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 5451.56 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 5450.44 GFl/s
+ time: 4.97766 ms memory_bandwidth: 980.945 GB/s flops: 5463.9 GFl/s
+ time: 4.99507 ms memory_bandwidth: 977.526 GB/s flops: 5444.85 GFl/s
+[AVG] flops_intensity: 5.1875 Fl/B  memory_bandwidth: 978.928 GB/s  flops: 5452.67 GFl/s
+[MEDIAN] flops_intensity: 5.1875 Fl/B  memory_bandwidth: 979.333 GB/s  flops: 5454.92 GFl/s
+[MAX] flops_intensity: 5.1875 Fl/B  memory_bandwidth: 983.372 GB/s  flops: 5477.42 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 6.4375 Fl/B
+DataMoved: 5000 MB
+ time: 4.9695 ms memory_bandwidth: 982.555 GB/s flops: 6791.63 GFl/s
+ time: 4.93568 ms memory_bandwidth: 989.289 GB/s flops: 6838.17 GFl/s
+ time: 4.95104 ms memory_bandwidth: 986.22 GB/s flops: 6816.96 GFl/s
+ time: 4.93766 ms memory_bandwidth: 988.891 GB/s flops: 6835.43 GFl/s
+ time: 4.92134 ms memory_bandwidth: 992.171 GB/s flops: 6858.09 GFl/s
+ time: 4.91725 ms memory_bandwidth: 992.997 GB/s flops: 6863.81 GFl/s
+ time: 4.92749 ms memory_bandwidth: 990.933 GB/s flops: 6849.54 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 6795.88 GFl/s
+ time: 4.93261 ms memory_bandwidth: 989.905 GB/s flops: 6842.43 GFl/s
+ time: 4.91725 ms memory_bandwidth: 992.997 GB/s flops: 6863.81 GFl/s
+ time: 4.92646 ms memory_bandwidth: 991.139 GB/s flops: 6850.97 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 6793.07 GFl/s
+ time: 4.9408 ms memory_bandwidth: 988.264 GB/s flops: 6831.09 GFl/s
+ time: 4.94592 ms memory_bandwidth: 987.24 GB/s flops: 6824.02 GFl/s
+ time: 4.92339 ms memory_bandwidth: 991.758 GB/s flops: 6855.24 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 6809.92 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 6783.29 GFl/s
+ time: 4.97459 ms memory_bandwidth: 981.55 GB/s flops: 6784.68 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 6805.7 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 6805.7 GFl/s
+ time: 4.96742 ms memory_bandwidth: 982.967 GB/s flops: 6794.48 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 6781.89 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 6798.68 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 6811.32 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 6769.36 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 6802.89 GFl/s
+ time: 4.96947 ms memory_bandwidth: 982.562 GB/s flops: 6791.68 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 6786.08 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 6809.92 GFl/s
+ time: 4.96845 ms memory_bandwidth: 982.764 GB/s flops: 6793.07 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 6804.29 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 6770.75 GFl/s
+ time: 4.9592 ms memory_bandwidth: 984.597 GB/s flops: 6805.74 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 6802.89 GFl/s
+ time: 4.95104 ms memory_bandwidth: 986.22 GB/s flops: 6816.96 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 6815.55 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 6802.89 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 6783.29 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 6804.29 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 6804.29 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 6808.51 GFl/s
+ time: 4.96128 ms memory_bandwidth: 984.184 GB/s flops: 6802.89 GFl/s
+ time: 4.94899 ms memory_bandwidth: 986.628 GB/s flops: 6819.78 GFl/s
+ time: 4.94387 ms memory_bandwidth: 987.649 GB/s flops: 6826.84 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 6770.75 GFl/s
+ time: 4.95514 ms memory_bandwidth: 985.404 GB/s flops: 6811.32 GFl/s
+ time: 4.96026 ms memory_bandwidth: 984.387 GB/s flops: 6804.29 GFl/s
+ time: 4.94589 ms memory_bandwidth: 987.247 GB/s flops: 6824.06 GFl/s
+ time: 4.93261 ms memory_bandwidth: 989.905 GB/s flops: 6842.43 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 6815.55 GFl/s
+[AVG] flops_intensity: 6.4375 Fl/B  memory_bandwidth: 985.433 GB/s  flops: 6811.52 GFl/s
+[MEDIAN] flops_intensity: 6.4375 Fl/B  memory_bandwidth: 984.594 GB/s  flops: 6805.72 GFl/s
+[MAX] flops_intensity: 6.4375 Fl/B  memory_bandwidth: 992.997 GB/s  flops: 6863.81 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 7.6875 Fl/B
+DataMoved: 5000 MB
+ time: 4.98518 ms memory_bandwidth: 979.465 GB/s flops: 8084.88 GFl/s
+ time: 4.93363 ms memory_bandwidth: 989.699 GB/s flops: 8169.37 GFl/s
+ time: 4.93875 ms memory_bandwidth: 988.673 GB/s flops: 8160.9 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 8128.87 GFl/s
+ time: 4.92851 ms memory_bandwidth: 990.728 GB/s flops: 8177.85 GFl/s
+ time: 4.92954 ms memory_bandwidth: 990.522 GB/s flops: 8176.15 GFl/s
+ time: 4.92134 ms memory_bandwidth: 992.171 GB/s flops: 8189.76 GFl/s
+ time: 4.93875 ms memory_bandwidth: 988.673 GB/s flops: 8160.9 GFl/s
+ time: 4.95206 ms memory_bandwidth: 986.016 GB/s flops: 8138.96 GFl/s
+ time: 4.93261 ms memory_bandwidth: 989.905 GB/s flops: 8171.06 GFl/s
+ time: 4.94899 ms memory_bandwidth: 986.628 GB/s flops: 8144.01 GFl/s
+ time: 4.94592 ms memory_bandwidth: 987.24 GB/s flops: 8149.07 GFl/s
+ time: 4.96435 ms memory_bandwidth: 983.575 GB/s flops: 8118.81 GFl/s
+ time: 4.97869 ms memory_bandwidth: 980.743 GB/s flops: 8095.43 GFl/s
+ time: 4.98483 ms memory_bandwidth: 979.534 GB/s flops: 8085.46 GFl/s
+ time: 4.99507 ms memory_bandwidth: 977.526 GB/s flops: 8068.88 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 8073.85 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 8090.44 GFl/s
+ time: 5.0176 ms memory_bandwidth: 973.137 GB/s flops: 8032.65 GFl/s
+ time: 5.00019 ms memory_bandwidth: 976.525 GB/s flops: 8060.62 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 8058.97 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 8077.16 GFl/s
+ time: 4.97664 ms memory_bandwidth: 981.146 GB/s flops: 8098.77 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 8090.44 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 8090.44 GFl/s
+ time: 4.99712 ms memory_bandwidth: 977.125 GB/s flops: 8065.57 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 8077.16 GFl/s
+ time: 4.99405 ms memory_bandwidth: 977.726 GB/s flops: 8070.53 GFl/s
+ time: 5.00736 ms memory_bandwidth: 975.127 GB/s flops: 8049.08 GFl/s
+ time: 4.98688 ms memory_bandwidth: 979.132 GB/s flops: 8082.14 GFl/s
+ time: 5.01146 ms memory_bandwidth: 974.33 GB/s flops: 8042.5 GFl/s
+ time: 5.00634 ms memory_bandwidth: 975.327 GB/s flops: 8050.73 GFl/s
+ time: 4.992 ms memory_bandwidth: 978.127 GB/s flops: 8073.85 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 8083.8 GFl/s
+ time: 5.00736 ms memory_bandwidth: 975.127 GB/s flops: 8049.08 GFl/s
+ time: 5.01555 ms memory_bandwidth: 973.534 GB/s flops: 8035.93 GFl/s
+ time: 4.98278 ms memory_bandwidth: 979.937 GB/s flops: 8088.78 GFl/s
+ time: 5.01658 ms memory_bandwidth: 973.336 GB/s flops: 8034.29 GFl/s
+ time: 4.98995 ms memory_bandwidth: 978.529 GB/s flops: 8077.16 GFl/s
+ time: 4.99917 ms memory_bandwidth: 976.725 GB/s flops: 8062.27 GFl/s
+ time: 5.00326 ms memory_bandwidth: 975.925 GB/s flops: 8055.67 GFl/s
+ time: 4.9961 ms memory_bandwidth: 977.326 GB/s flops: 8067.23 GFl/s
+ time: 4.99814 ms memory_bandwidth: 976.925 GB/s flops: 8063.92 GFl/s
+ time: 4.99405 ms memory_bandwidth: 977.726 GB/s flops: 8070.53 GFl/s
+ time: 4.98893 ms memory_bandwidth: 978.73 GB/s flops: 8078.82 GFl/s
+ time: 4.99712 ms memory_bandwidth: 977.125 GB/s flops: 8065.57 GFl/s
+ time: 5.00736 ms memory_bandwidth: 975.127 GB/s flops: 8049.08 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 8090.44 GFl/s
+ time: 4.99098 ms memory_bandwidth: 978.328 GB/s flops: 8075.5 GFl/s
+ time: 4.99814 ms memory_bandwidth: 976.925 GB/s flops: 8063.92 GFl/s
+[AVG] flops_intensity: 7.6875 Fl/B  memory_bandwidth: 980.126 GB/s  flops: 8090.35 GFl/s
+[MEDIAN] flops_intensity: 7.6875 Fl/B  memory_bandwidth: 978.529 GB/s  flops: 8077.16 GFl/s
+[MAX] flops_intensity: 7.6875 Fl/B  memory_bandwidth: 992.171 GB/s  flops: 8189.76 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 10.1875 Fl/B
+DataMoved: 5000 MB
+ time: 4.97293 ms memory_bandwidth: 981.879 GB/s flops: 10740.5 GFl/s
+ time: 4.94797 ms memory_bandwidth: 986.832 GB/s flops: 10794.7 GFl/s
+ time: 4.95923 ms memory_bandwidth: 984.59 GB/s flops: 10770.2 GFl/s
+ time: 4.9664 ms memory_bandwidth: 983.169 GB/s flops: 10754.6 GFl/s
+ time: 4.9623 ms memory_bandwidth: 983.981 GB/s flops: 10763.5 GFl/s
+ time: 4.95821 ms memory_bandwidth: 984.794 GB/s flops: 10772.4 GFl/s
+ time: 4.95616 ms memory_bandwidth: 985.201 GB/s flops: 10776.9 GFl/s
+ time: 4.95718 ms memory_bandwidth: 984.997 GB/s flops: 10774.6 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 10679.8 GFl/s
+ time: 4.99302 ms memory_bandwidth: 977.927 GB/s flops: 10697.3 GFl/s
+ time: 4.98688 ms memory_bandwidth: 979.132 GB/s flops: 10710.5 GFl/s
+ time: 5.00122 ms memory_bandwidth: 976.325 GB/s flops: 10679.8 GFl/s
+ time: 5.01146 ms memory_bandwidth: 974.33 GB/s flops: 10657.9 GFl/s
+ time: 5.03091 ms memory_bandwidth: 970.562 GB/s flops: 10616.7 GFl/s
+ time: 5.03706 ms memory_bandwidth: 969.378 GB/s flops: 10603.8 GFl/s
+ time: 5.05549 ms memory_bandwidth: 965.844 GB/s flops: 10565.1 GFl/s
+ time: 5.03194 ms memory_bandwidth: 970.365 GB/s flops: 10614.6 GFl/s
+ time: 5.07904 ms memory_bandwidth: 961.365 GB/s flops: 10516.1 GFl/s
+ time: 5.05139 ms memory_bandwidth: 966.627 GB/s flops: 10573.7 GFl/s
+ time: 5.04525 ms memory_bandwidth: 967.804 GB/s flops: 10586.6 GFl/s
+ time: 5.04934 ms memory_bandwidth: 967.019 GB/s flops: 10578 GFl/s
+ time: 5.06982 ms memory_bandwidth: 963.113 GB/s flops: 10535.2 GFl/s
+ time: 5.04422 ms memory_bandwidth: 968.001 GB/s flops: 10588.7 GFl/s
+ time: 5.04832 ms memory_bandwidth: 967.215 GB/s flops: 10580.1 GFl/s
+ time: 5.0432 ms memory_bandwidth: 968.197 GB/s flops: 10590.9 GFl/s
+ time: 5.05037 ms memory_bandwidth: 966.823 GB/s flops: 10575.8 GFl/s
+ time: 5.03398 ms memory_bandwidth: 969.97 GB/s flops: 10610.3 GFl/s
+ time: 5.04218 ms memory_bandwidth: 968.394 GB/s flops: 10593 GFl/s
+ time: 5.05549 ms memory_bandwidth: 965.844 GB/s flops: 10565.1 GFl/s
+ time: 5.05139 ms memory_bandwidth: 966.627 GB/s flops: 10573.7 GFl/s
+ time: 5.07085 ms memory_bandwidth: 962.918 GB/s flops: 10533.1 GFl/s
+ time: 5.04934 ms memory_bandwidth: 967.019 GB/s flops: 10578 GFl/s
+ time: 5.05242 ms memory_bandwidth: 966.431 GB/s flops: 10571.5 GFl/s
+ time: 5.06368 ms memory_bandwidth: 964.281 GB/s flops: 10548 GFl/s
+ time: 5.06061 ms memory_bandwidth: 964.867 GB/s flops: 10554.4 GFl/s
+ time: 5.05754 ms memory_bandwidth: 965.453 GB/s flops: 10560.8 GFl/s
+ time: 5.0473 ms memory_bandwidth: 967.412 GB/s flops: 10582.3 GFl/s
+ time: 5.04627 ms memory_bandwidth: 967.608 GB/s flops: 10584.4 GFl/s
+ time: 5.05651 ms memory_bandwidth: 965.648 GB/s flops: 10563 GFl/s
+ time: 5.04115 ms memory_bandwidth: 968.591 GB/s flops: 10595.2 GFl/s
+ time: 5.06778 ms memory_bandwidth: 963.502 GB/s flops: 10539.5 GFl/s
+ time: 5.0688 ms memory_bandwidth: 963.307 GB/s flops: 10537.4 GFl/s
+ time: 5.0473 ms memory_bandwidth: 967.412 GB/s flops: 10582.3 GFl/s
+ time: 5.03808 ms memory_bandwidth: 969.181 GB/s flops: 10601.6 GFl/s
+ time: 5.04013 ms memory_bandwidth: 968.787 GB/s flops: 10597.3 GFl/s
+ time: 5.04013 ms memory_bandwidth: 968.787 GB/s flops: 10597.3 GFl/s
+ time: 5.05754 ms memory_bandwidth: 965.453 GB/s flops: 10560.8 GFl/s
+ time: 5.04218 ms memory_bandwidth: 968.394 GB/s flops: 10593 GFl/s
+ time: 5.04934 ms memory_bandwidth: 967.019 GB/s flops: 10578 GFl/s
+ time: 5.05549 ms memory_bandwidth: 965.844 GB/s flops: 10565.1 GFl/s
+[AVG] flops_intensity: 10.1875 Fl/B  memory_bandwidth: 970.611 GB/s  flops: 10617.3 GFl/s
+[MEDIAN] flops_intensity: 10.1875 Fl/B  memory_bandwidth: 967.903 GB/s  flops: 10587.6 GFl/s
+[MAX] flops_intensity: 10.1875 Fl/B  memory_bandwidth: 986.832 GB/s  flops: 10794.7 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 12.6875 Fl/B
+DataMoved: 5000 MB
+ time: 4.9919 ms memory_bandwidth: 978.146 GB/s flops: 13325.4 GFl/s
+ time: 4.97357 ms memory_bandwidth: 981.752 GB/s flops: 13374.5 GFl/s
+ time: 4.9879 ms memory_bandwidth: 978.931 GB/s flops: 13336.1 GFl/s
+ time: 4.98176 ms memory_bandwidth: 980.138 GB/s flops: 13352.5 GFl/s
+ time: 4.97562 ms memory_bandwidth: 981.348 GB/s flops: 13369 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 13341.5 GFl/s
+ time: 4.98586 ms memory_bandwidth: 979.333 GB/s flops: 13341.5 GFl/s
+ time: 5.0729 ms memory_bandwidth: 962.53 GB/s flops: 13112.6 GFl/s
+ time: 5.07494 ms memory_bandwidth: 962.141 GB/s flops: 13107.3 GFl/s
+ time: 5.0473 ms memory_bandwidth: 967.412 GB/s flops: 13179.1 GFl/s
+ time: 5.05651 ms memory_bandwidth: 965.648 GB/s flops: 13155.1 GFl/s
+ time: 5.09235 ms memory_bandwidth: 958.852 GB/s flops: 13062.5 GFl/s
+ time: 5.14048 ms memory_bandwidth: 949.875 GB/s flops: 12940.2 GFl/s
+ time: 5.13536 ms memory_bandwidth: 950.822 GB/s flops: 12953.1 GFl/s
+ time: 5.14048 ms memory_bandwidth: 949.875 GB/s flops: 12940.2 GFl/s
+ time: 5.18349 ms memory_bandwidth: 941.994 GB/s flops: 12832.9 GFl/s
+ time: 5.25414 ms memory_bandwidth: 929.326 GB/s flops: 12660.3 GFl/s
+ time: 5.25312 ms memory_bandwidth: 929.507 GB/s flops: 12662.8 GFl/s
+ time: 5.26234 ms memory_bandwidth: 927.879 GB/s flops: 12640.6 GFl/s
+ time: 5.28691 ms memory_bandwidth: 923.566 GB/s flops: 12581.8 GFl/s
+ time: 5.32378 ms memory_bandwidth: 917.171 GB/s flops: 12494.7 GFl/s
+ time: 5.32685 ms memory_bandwidth: 916.642 GB/s flops: 12487.5 GFl/s
+ time: 5.31968 ms memory_bandwidth: 917.877 GB/s flops: 12504.3 GFl/s
+ time: 5.3289 ms memory_bandwidth: 916.29 GB/s flops: 12482.7 GFl/s
+ time: 5.3248 ms memory_bandwidth: 916.995 GB/s flops: 12492.3 GFl/s
+ time: 5.32992 ms memory_bandwidth: 916.114 GB/s flops: 12480.3 GFl/s
+ time: 5.32582 ms memory_bandwidth: 916.818 GB/s flops: 12489.9 GFl/s
+ time: 5.33402 ms memory_bandwidth: 915.41 GB/s flops: 12470.7 GFl/s
+ time: 5.33197 ms memory_bandwidth: 915.762 GB/s flops: 12475.5 GFl/s
+ time: 5.32685 ms memory_bandwidth: 916.642 GB/s flops: 12487.5 GFl/s
+ time: 5.32173 ms memory_bandwidth: 917.524 GB/s flops: 12499.5 GFl/s
+ time: 5.32582 ms memory_bandwidth: 916.818 GB/s flops: 12489.9 GFl/s
+ time: 5.3289 ms memory_bandwidth: 916.29 GB/s flops: 12482.7 GFl/s
+ time: 5.32275 ms memory_bandwidth: 917.347 GB/s flops: 12497.1 GFl/s
+ time: 5.31149 ms memory_bandwidth: 919.293 GB/s flops: 12523.6 GFl/s
+ time: 5.30432 ms memory_bandwidth: 920.535 GB/s flops: 12540.5 GFl/s
+ time: 5.30125 ms memory_bandwidth: 921.068 GB/s flops: 12547.8 GFl/s
+ time: 5.3033 ms memory_bandwidth: 920.713 GB/s flops: 12543 GFl/s
+ time: 5.30637 ms memory_bandwidth: 920.18 GB/s flops: 12535.7 GFl/s
+ time: 5.30637 ms memory_bandwidth: 920.18 GB/s flops: 12535.7 GFl/s
+ time: 5.30227 ms memory_bandwidth: 920.891 GB/s flops: 12545.4 GFl/s
+ time: 5.28486 ms memory_bandwidth: 923.924 GB/s flops: 12586.7 GFl/s
+ time: 5.27258 ms memory_bandwidth: 926.077 GB/s flops: 12616 GFl/s
+ time: 5.2777 ms memory_bandwidth: 925.179 GB/s flops: 12603.8 GFl/s
+ time: 5.26643 ms memory_bandwidth: 927.158 GB/s flops: 12630.8 GFl/s
+ time: 5.26029 ms memory_bandwidth: 928.241 GB/s flops: 12645.5 GFl/s
+ time: 5.26234 ms memory_bandwidth: 927.879 GB/s flops: 12640.6 GFl/s
+ time: 5.27258 ms memory_bandwidth: 926.077 GB/s flops: 12616 GFl/s
+ time: 5.26438 ms memory_bandwidth: 927.518 GB/s flops: 12635.7 GFl/s
+ time: 5.26848 ms memory_bandwidth: 926.797 GB/s flops: 12625.9 GFl/s
+[AVG] flops_intensity: 12.6875 Fl/B  memory_bandwidth: 935.876 GB/s  flops: 12749.5 GFl/s
+[MEDIAN] flops_intensity: 12.6875 Fl/B  memory_bandwidth: 926.077 GB/s  flops: 12616 GFl/s
+[MAX] flops_intensity: 12.6875 Fl/B  memory_bandwidth: 981.752 GB/s  flops: 13374.5 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 15.1875 Fl/B
+DataMoved: 5000 MB
+ time: 5.19078 ms memory_bandwidth: 940.67 GB/s flops: 15339.9 GFl/s
+ time: 5.14355 ms memory_bandwidth: 949.308 GB/s flops: 15480.8 GFl/s
+ time: 5.14355 ms memory_bandwidth: 949.308 GB/s flops: 15480.8 GFl/s
+ time: 5.13638 ms memory_bandwidth: 950.632 GB/s flops: 15502.4 GFl/s
+ time: 5.20909 ms memory_bandwidth: 937.364 GB/s flops: 15286 GFl/s
+ time: 5.50912 ms memory_bandwidth: 886.314 GB/s flops: 14453.5 GFl/s
+ time: 5.51117 ms memory_bandwidth: 885.985 GB/s flops: 14448.2 GFl/s
+ time: 5.52038 ms memory_bandwidth: 884.506 GB/s flops: 14424 GFl/s
+ time: 5.51424 ms memory_bandwidth: 885.492 GB/s flops: 14440.1 GFl/s
+ time: 6.09894 ms memory_bandwidth: 800.6 GB/s flops: 13055.7 GFl/s
+ time: 6.16141 ms memory_bandwidth: 792.483 GB/s flops: 12923.4 GFl/s
+ time: 6.15117 ms memory_bandwidth: 793.803 GB/s flops: 12944.9 GFl/s
+ time: 6.25766 ms memory_bandwidth: 780.293 GB/s flops: 12724.6 GFl/s
+ time: 6.40717 ms memory_bandwidth: 762.086 GB/s flops: 12427.7 GFl/s
+ time: 6.4041 ms memory_bandwidth: 762.451 GB/s flops: 12433.6 GFl/s
+ time: 6.41229 ms memory_bandwidth: 761.477 GB/s flops: 12417.8 GFl/s
+ time: 6.3785 ms memory_bandwidth: 765.512 GB/s flops: 12483.5 GFl/s
+ time: 6.38566 ms memory_bandwidth: 764.652 GB/s flops: 12469.5 GFl/s
+ time: 6.38157 ms memory_bandwidth: 765.143 GB/s flops: 12477.5 GFl/s
+ time: 6.38976 ms memory_bandwidth: 764.162 GB/s flops: 12461.5 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 12479.5 GFl/s
+ time: 6.38259 ms memory_bandwidth: 765.02 GB/s flops: 12475.5 GFl/s
+ time: 6.37747 ms memory_bandwidth: 765.634 GB/s flops: 12485.5 GFl/s
+ time: 6.37952 ms memory_bandwidth: 765.389 GB/s flops: 12481.5 GFl/s
+ time: 6.37952 ms memory_bandwidth: 765.389 GB/s flops: 12481.5 GFl/s
+ time: 6.38259 ms memory_bandwidth: 765.02 GB/s flops: 12475.5 GFl/s
+ time: 6.3785 ms memory_bandwidth: 765.512 GB/s flops: 12483.5 GFl/s
+ time: 6.38566 ms memory_bandwidth: 764.652 GB/s flops: 12469.5 GFl/s
+ time: 6.38259 ms memory_bandwidth: 765.02 GB/s flops: 12475.5 GFl/s
+ time: 6.3785 ms memory_bandwidth: 765.512 GB/s flops: 12483.5 GFl/s
+ time: 6.37645 ms memory_bandwidth: 765.757 GB/s flops: 12487.6 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 12479.5 GFl/s
+ time: 6.38259 ms memory_bandwidth: 765.02 GB/s flops: 12475.5 GFl/s
+ time: 6.38157 ms memory_bandwidth: 765.143 GB/s flops: 12477.5 GFl/s
+ time: 6.38259 ms memory_bandwidth: 765.02 GB/s flops: 12475.5 GFl/s
+ time: 6.37747 ms memory_bandwidth: 765.634 GB/s flops: 12485.5 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 12479.5 GFl/s
+ time: 6.29555 ms memory_bandwidth: 775.597 GB/s flops: 12648 GFl/s
+ time: 6.17267 ms memory_bandwidth: 791.037 GB/s flops: 12899.8 GFl/s
+ time: 6.17267 ms memory_bandwidth: 791.037 GB/s flops: 12899.8 GFl/s
+ time: 6.17165 ms memory_bandwidth: 791.168 GB/s flops: 12901.9 GFl/s
+ time: 6.16038 ms memory_bandwidth: 792.615 GB/s flops: 12925.5 GFl/s
+ time: 6.1624 ms memory_bandwidth: 792.356 GB/s flops: 12921.3 GFl/s
+ time: 6.1655 ms memory_bandwidth: 791.957 GB/s flops: 12914.8 GFl/s
+ time: 6.15526 ms memory_bandwidth: 793.274 GB/s flops: 12936.3 GFl/s
+ time: 6.16957 ms memory_bandwidth: 791.435 GB/s flops: 12906.3 GFl/s
+ time: 6.16038 ms memory_bandwidth: 792.615 GB/s flops: 12925.5 GFl/s
+ time: 6.16448 ms memory_bandwidth: 792.088 GB/s flops: 12916.9 GFl/s
+ time: 6.10714 ms memory_bandwidth: 799.526 GB/s flops: 13038.2 GFl/s
+ time: 6.09792 ms memory_bandwidth: 800.734 GB/s flops: 13057.9 GFl/s
+[AVG] flops_intensity: 15.1875 Fl/B  memory_bandwidth: 801.744 GB/s  flops: 13074.4 GFl/s
+[MEDIAN] flops_intensity: 15.1875 Fl/B  memory_bandwidth: 777.945 GB/s  flops: 12686.3 GFl/s
+[MAX] flops_intensity: 15.1875 Fl/B  memory_bandwidth: 950.632 GB/s  flops: 15502.4 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 17.6875 Fl/B
+DataMoved: 5000 MB
+ time: 5.97418 ms memory_bandwidth: 817.32 GB/s flops: 15522.4 GFl/s
+ time: 5.94227 ms memory_bandwidth: 821.708 GB/s flops: 15605.7 GFl/s
+ time: 5.93101 ms memory_bandwidth: 823.269 GB/s flops: 15635.4 GFl/s
+ time: 5.93101 ms memory_bandwidth: 823.269 GB/s flops: 15635.4 GFl/s
+ time: 6.08154 ms memory_bandwidth: 802.891 GB/s flops: 15248.4 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 14533.8 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 14533.8 GFl/s
+ time: 6.38054 ms memory_bandwidth: 765.266 GB/s flops: 14533.8 GFl/s
+ time: 6.74611 ms memory_bandwidth: 723.797 GB/s flops: 13746.2 GFl/s
+ time: 6.95808 ms memory_bandwidth: 701.747 GB/s flops: 13327.4 GFl/s
+ time: 6.95091 ms memory_bandwidth: 702.471 GB/s flops: 13341.2 GFl/s
+ time: 7.12909 ms memory_bandwidth: 684.914 GB/s flops: 13007.8 GFl/s
+ time: 7.25094 ms memory_bandwidth: 673.404 GB/s flops: 12789.2 GFl/s
+ time: 7.25606 ms memory_bandwidth: 672.929 GB/s flops: 12780.1 GFl/s
+ time: 7.23763 ms memory_bandwidth: 674.642 GB/s flops: 12812.7 GFl/s
+ time: 7.2489 ms memory_bandwidth: 673.594 GB/s flops: 12792.8 GFl/s
+ time: 7.23558 ms memory_bandwidth: 674.833 GB/s flops: 12816.3 GFl/s
+ time: 7.22125 ms memory_bandwidth: 676.173 GB/s flops: 12841.7 GFl/s
+ time: 7.2192 ms memory_bandwidth: 676.365 GB/s flops: 12845.4 GFl/s
+ time: 7.22022 ms memory_bandwidth: 676.269 GB/s flops: 12843.6 GFl/s
+ time: 7.20998 ms memory_bandwidth: 677.229 GB/s flops: 12861.8 GFl/s
+ time: 7.21818 ms memory_bandwidth: 676.461 GB/s flops: 12847.2 GFl/s
+ time: 7.21715 ms memory_bandwidth: 676.557 GB/s flops: 12849 GFl/s
+ time: 7.20896 ms memory_bandwidth: 677.326 GB/s flops: 12863.6 GFl/s
+ time: 7.21306 ms memory_bandwidth: 676.941 GB/s flops: 12856.3 GFl/s
+ time: 7.22432 ms memory_bandwidth: 675.885 GB/s flops: 12836.3 GFl/s
+ time: 7.21715 ms memory_bandwidth: 676.557 GB/s flops: 12849 GFl/s
+ time: 7.22125 ms memory_bandwidth: 676.173 GB/s flops: 12841.7 GFl/s
+ time: 7.21613 ms memory_bandwidth: 676.653 GB/s flops: 12850.9 GFl/s
+ time: 7.21715 ms memory_bandwidth: 676.557 GB/s flops: 12849 GFl/s
+ time: 7.22022 ms memory_bandwidth: 676.269 GB/s flops: 12843.6 GFl/s
+ time: 7.22125 ms memory_bandwidth: 676.173 GB/s flops: 12841.7 GFl/s
+ time: 7.21613 ms memory_bandwidth: 676.653 GB/s flops: 12850.9 GFl/s
+ time: 7.2151 ms memory_bandwidth: 676.749 GB/s flops: 12852.7 GFl/s
+ time: 7.23251 ms memory_bandwidth: 675.12 GB/s flops: 12821.7 GFl/s
+ time: 7.24275 ms memory_bandwidth: 674.165 GB/s flops: 12803.6 GFl/s
+ time: 7.24378 ms memory_bandwidth: 674.07 GB/s flops: 12801.8 GFl/s
+ time: 7.2407 ms memory_bandwidth: 674.356 GB/s flops: 12807.2 GFl/s
+ time: 6.96115 ms memory_bandwidth: 701.437 GB/s flops: 13321.6 GFl/s
+ time: 6.94883 ms memory_bandwidth: 702.681 GB/s flops: 13345.2 GFl/s
+ time: 6.94886 ms memory_bandwidth: 702.678 GB/s flops: 13345.1 GFl/s
+ time: 6.95706 ms memory_bandwidth: 701.85 GB/s flops: 13329.4 GFl/s
+ time: 6.94886 ms memory_bandwidth: 702.678 GB/s flops: 13345.1 GFl/s
+ time: 6.94374 ms memory_bandwidth: 703.196 GB/s flops: 13355 GFl/s
+ time: 6.96218 ms memory_bandwidth: 701.334 GB/s flops: 13319.6 GFl/s
+ time: 6.94682 ms memory_bandwidth: 702.885 GB/s flops: 13349.1 GFl/s
+ time: 6.93965 ms memory_bandwidth: 703.611 GB/s flops: 13362.8 GFl/s
+ time: 6.94067 ms memory_bandwidth: 703.507 GB/s flops: 13360.9 GFl/s
+ time: 6.94272 ms memory_bandwidth: 703.3 GB/s flops: 13356.9 GFl/s
+ time: 6.94272 ms memory_bandwidth: 703.3 GB/s flops: 13356.9 GFl/s
+[AVG] flops_intensity: 17.6875 Fl/B  memory_bandwidth: 703.955 GB/s  flops: 13369.4 GFl/s
+[MEDIAN] flops_intensity: 17.6875 Fl/B  memory_bandwidth: 677.277 GB/s  flops: 12862.7 GFl/s
+[MAX] flops_intensity: 17.6875 Fl/B  memory_bandwidth: 823.269 GB/s  flops: 15635.4 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 20.1875 Fl/B
+DataMoved: 5000 MB
+ time: 6.77872 ms memory_bandwidth: 720.315 GB/s flops: 15613.7 GFl/s
+ time: 6.73178 ms memory_bandwidth: 725.338 GB/s flops: 15722.5 GFl/s
+ time: 6.72358 ms memory_bandwidth: 726.222 GB/s flops: 15741.7 GFl/s
+ time: 6.72358 ms memory_bandwidth: 726.222 GB/s flops: 15741.7 GFl/s
+ time: 6.72666 ms memory_bandwidth: 725.89 GB/s flops: 15734.5 GFl/s
+ time: 6.72256 ms memory_bandwidth: 726.332 GB/s flops: 15744.1 GFl/s
+ time: 7.40352 ms memory_bandwidth: 659.526 GB/s flops: 14296 GFl/s
+ time: 7.50182 ms memory_bandwidth: 650.883 GB/s flops: 14108.7 GFl/s
+ time: 7.4967 ms memory_bandwidth: 651.328 GB/s flops: 14118.3 GFl/s
+ time: 7.90835 ms memory_bandwidth: 617.425 GB/s flops: 13383.4 GFl/s
+ time: 7.91757 ms memory_bandwidth: 616.706 GB/s flops: 13367.8 GFl/s
+ time: 7.91962 ms memory_bandwidth: 616.547 GB/s flops: 13364.4 GFl/s
+ time: 7.9104 ms memory_bandwidth: 617.265 GB/s flops: 13379.9 GFl/s
+ time: 7.9063 ms memory_bandwidth: 617.585 GB/s flops: 13386.9 GFl/s
+ time: 7.90221 ms memory_bandwidth: 617.905 GB/s flops: 13393.8 GFl/s
+ time: 7.91245 ms memory_bandwidth: 617.105 GB/s flops: 13376.5 GFl/s
+ time: 7.91962 ms memory_bandwidth: 616.547 GB/s flops: 13364.4 GFl/s
+ time: 7.91142 ms memory_bandwidth: 617.185 GB/s flops: 13378.2 GFl/s
+ time: 7.90733 ms memory_bandwidth: 617.505 GB/s flops: 13385.1 GFl/s
+ time: 7.90938 ms memory_bandwidth: 617.345 GB/s flops: 13381.7 GFl/s
+ time: 7.91142 ms memory_bandwidth: 617.185 GB/s flops: 13378.2 GFl/s
+ time: 7.90835 ms memory_bandwidth: 617.425 GB/s flops: 13383.4 GFl/s
+ time: 7.90938 ms memory_bandwidth: 617.345 GB/s flops: 13381.7 GFl/s
+ time: 7.90426 ms memory_bandwidth: 617.745 GB/s flops: 13390.3 GFl/s
+ time: 7.90938 ms memory_bandwidth: 617.345 GB/s flops: 13381.7 GFl/s
+ time: 7.90938 ms memory_bandwidth: 617.345 GB/s flops: 13381.7 GFl/s
+ time: 7.89504 ms memory_bandwidth: 618.466 GB/s flops: 13406 GFl/s
+ time: 7.82848 ms memory_bandwidth: 623.724 GB/s flops: 13519.9 GFl/s
+ time: 7.82541 ms memory_bandwidth: 623.969 GB/s flops: 13525.3 GFl/s
+ time: 7.82541 ms memory_bandwidth: 623.969 GB/s flops: 13525.3 GFl/s
+ time: 7.82541 ms memory_bandwidth: 623.969 GB/s flops: 13525.3 GFl/s
+ time: 7.82643 ms memory_bandwidth: 623.887 GB/s flops: 13523.5 GFl/s
+ time: 7.82438 ms memory_bandwidth: 624.051 GB/s flops: 13527 GFl/s
+ time: 7.82848 ms memory_bandwidth: 623.724 GB/s flops: 13519.9 GFl/s
+ time: 7.82438 ms memory_bandwidth: 624.051 GB/s flops: 13527 GFl/s
+ time: 7.82131 ms memory_bandwidth: 624.296 GB/s flops: 13532.3 GFl/s
+ time: 7.82234 ms memory_bandwidth: 624.214 GB/s flops: 13530.6 GFl/s
+ time: 7.82541 ms memory_bandwidth: 623.969 GB/s flops: 13525.3 GFl/s
+ time: 7.81926 ms memory_bandwidth: 624.459 GB/s flops: 13535.9 GFl/s
+ time: 7.81824 ms memory_bandwidth: 624.541 GB/s flops: 13537.7 GFl/s
+ time: 7.82029 ms memory_bandwidth: 624.378 GB/s flops: 13534.1 GFl/s
+ time: 7.81926 ms memory_bandwidth: 624.459 GB/s flops: 13535.9 GFl/s
+ time: 7.82848 ms memory_bandwidth: 623.724 GB/s flops: 13519.9 GFl/s
+ time: 7.82029 ms memory_bandwidth: 624.378 GB/s flops: 13534.1 GFl/s
+ time: 7.82438 ms memory_bandwidth: 624.051 GB/s flops: 13527 GFl/s
+ time: 7.82438 ms memory_bandwidth: 624.051 GB/s flops: 13527 GFl/s
+ time: 7.82234 ms memory_bandwidth: 624.214 GB/s flops: 13530.6 GFl/s
+ time: 7.82234 ms memory_bandwidth: 624.214 GB/s flops: 13530.6 GFl/s
+ time: 7.82029 ms memory_bandwidth: 624.378 GB/s flops: 13534.1 GFl/s
+ time: 7.81722 ms memory_bandwidth: 624.623 GB/s flops: 13539.4 GFl/s
+[AVG] flops_intensity: 20.1875 Fl/B  memory_bandwidth: 635.586 GB/s  flops: 13777.1 GFl/s
+[MEDIAN] flops_intensity: 20.1875 Fl/B  memory_bandwidth: 623.969 GB/s  flops: 13525.3 GFl/s
+[MAX] flops_intensity: 20.1875 Fl/B  memory_bandwidth: 726.332 GB/s  flops: 15744.1 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 22.6875 Fl/B
+DataMoved: 5000 MB
+ time: 7.57933 ms memory_bandwidth: 644.228 GB/s flops: 15693.7 GFl/s
+ time: 7.53254 ms memory_bandwidth: 648.229 GB/s flops: 15791.2 GFl/s
+ time: 7.52947 ms memory_bandwidth: 648.493 GB/s flops: 15797.6 GFl/s
+ time: 7.52538 ms memory_bandwidth: 648.846 GB/s flops: 15806.2 GFl/s
+ time: 7.52333 ms memory_bandwidth: 649.023 GB/s flops: 15810.5 GFl/s
+ time: 8.15718 ms memory_bandwidth: 598.59 GB/s flops: 14582 GFl/s
+ time: 8.21658 ms memory_bandwidth: 594.264 GB/s flops: 14476.6 GFl/s
+ time: 8.31386 ms memory_bandwidth: 587.31 GB/s flops: 14307.2 GFl/s
+ time: 8.68147 ms memory_bandwidth: 562.441 GB/s flops: 13701.3 GFl/s
+ time: 8.66099 ms memory_bandwidth: 563.771 GB/s flops: 13733.7 GFl/s
+ time: 8.78182 ms memory_bandwidth: 556.013 GB/s flops: 13544.8 GFl/s
+ time: 8.81766 ms memory_bandwidth: 553.754 GB/s flops: 13489.7 GFl/s
+ time: 8.81869 ms memory_bandwidth: 553.689 GB/s flops: 13488.2 GFl/s
+ time: 8.81766 ms memory_bandwidth: 553.754 GB/s flops: 13489.7 GFl/s
+ time: 8.81357 ms memory_bandwidth: 554.011 GB/s flops: 13496 GFl/s
+ time: 8.80845 ms memory_bandwidth: 554.333 GB/s flops: 13503.8 GFl/s
+ time: 8.8023 ms memory_bandwidth: 554.72 GB/s flops: 13513.3 GFl/s
+ time: 8.8064 ms memory_bandwidth: 554.462 GB/s flops: 13507 GFl/s
+ time: 8.80845 ms memory_bandwidth: 554.333 GB/s flops: 13503.8 GFl/s
+ time: 8.81766 ms memory_bandwidth: 553.754 GB/s flops: 13489.7 GFl/s
+ time: 8.80845 ms memory_bandwidth: 554.333 GB/s flops: 13503.8 GFl/s
+ time: 8.82074 ms memory_bandwidth: 553.561 GB/s flops: 13485 GFl/s
+ time: 8.8064 ms memory_bandwidth: 554.462 GB/s flops: 13507 GFl/s
+ time: 8.80947 ms memory_bandwidth: 554.268 GB/s flops: 13502.3 GFl/s
+ time: 8.60672 ms memory_bandwidth: 567.326 GB/s flops: 13820.3 GFl/s
+ time: 8.56269 ms memory_bandwidth: 570.243 GB/s flops: 13891.4 GFl/s
+ time: 8.5688 ms memory_bandwidth: 569.836 GB/s flops: 13881.5 GFl/s
+ time: 8.56781 ms memory_bandwidth: 569.902 GB/s flops: 13883.1 GFl/s
+ time: 8.57498 ms memory_bandwidth: 569.426 GB/s flops: 13871.5 GFl/s
+ time: 8.57498 ms memory_bandwidth: 569.426 GB/s flops: 13871.5 GFl/s
+ time: 8.57293 ms memory_bandwidth: 569.562 GB/s flops: 13874.8 GFl/s
+ time: 8.57907 ms memory_bandwidth: 569.154 GB/s flops: 13864.9 GFl/s
+ time: 8.57395 ms memory_bandwidth: 569.494 GB/s flops: 13873.2 GFl/s
+ time: 8.576 ms memory_bandwidth: 569.358 GB/s flops: 13869.9 GFl/s
+ time: 8.57088 ms memory_bandwidth: 569.698 GB/s flops: 13878.1 GFl/s
+ time: 8.57395 ms memory_bandwidth: 569.494 GB/s flops: 13873.2 GFl/s
+ time: 8.57805 ms memory_bandwidth: 569.222 GB/s flops: 13866.5 GFl/s
+ time: 8.57088 ms memory_bandwidth: 569.698 GB/s flops: 13878.1 GFl/s
+ time: 8.57702 ms memory_bandwidth: 569.29 GB/s flops: 13868.2 GFl/s
+ time: 8.56986 ms memory_bandwidth: 569.766 GB/s flops: 13879.8 GFl/s
+ time: 8.57702 ms memory_bandwidth: 569.29 GB/s flops: 13868.2 GFl/s
+ time: 8.57395 ms memory_bandwidth: 569.494 GB/s flops: 13873.2 GFl/s
+ time: 8.5719 ms memory_bandwidth: 569.63 GB/s flops: 13876.5 GFl/s
+ time: 8.5801 ms memory_bandwidth: 569.086 GB/s flops: 13863.2 GFl/s
+ time: 8.56883 ms memory_bandwidth: 569.834 GB/s flops: 13881.5 GFl/s
+ time: 8.56986 ms memory_bandwidth: 569.766 GB/s flops: 13879.8 GFl/s
+ time: 8.57395 ms memory_bandwidth: 569.494 GB/s flops: 13873.2 GFl/s
+ time: 8.57293 ms memory_bandwidth: 569.562 GB/s flops: 13874.8 GFl/s
+ time: 8.57395 ms memory_bandwidth: 569.494 GB/s flops: 13873.2 GFl/s
+ time: 8.56986 ms memory_bandwidth: 569.766 GB/s flops: 13879.8 GFl/s
+[AVG] flops_intensity: 22.6875 Fl/B  memory_bandwidth: 574.219 GB/s  flops: 13988.3 GFl/s
+[MEDIAN] flops_intensity: 22.6875 Fl/B  memory_bandwidth: 569.46 GB/s  flops: 13872.3 GFl/s
+[MAX] flops_intensity: 22.6875 Fl/B  memory_bandwidth: 649.023 GB/s  flops: 15810.5 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 25.1875 Fl/B
+DataMoved: 5000 MB
+ time: 8.38118 ms memory_bandwidth: 582.592 GB/s flops: 15756.1 GFl/s
+ time: 8.33434 ms memory_bandwidth: 585.867 GB/s flops: 15844.7 GFl/s
+ time: 8.3712 ms memory_bandwidth: 583.287 GB/s flops: 15774.9 GFl/s
+ time: 8.39987 ms memory_bandwidth: 581.296 GB/s flops: 15721.1 GFl/s
+ time: 8.4009 ms memory_bandwidth: 581.225 GB/s flops: 15719.2 GFl/s
+ time: 8.92518 ms memory_bandwidth: 547.083 GB/s flops: 14795.8 GFl/s
+ time: 9.09312 ms memory_bandwidth: 536.979 GB/s flops: 14522.5 GFl/s
+ time: 9.2969 ms memory_bandwidth: 525.209 GB/s flops: 14204.2 GFl/s
+ time: 9.53856 ms memory_bandwidth: 511.902 GB/s flops: 13844.3 GFl/s
+ time: 9.5447 ms memory_bandwidth: 511.573 GB/s flops: 13835.4 GFl/s
+ time: 9.52832 ms memory_bandwidth: 512.453 GB/s flops: 13859.2 GFl/s
+ time: 9.53549 ms memory_bandwidth: 512.067 GB/s flops: 13848.8 GFl/s
+ time: 9.53344 ms memory_bandwidth: 512.177 GB/s flops: 13851.8 GFl/s
+ time: 9.53344 ms memory_bandwidth: 512.177 GB/s flops: 13851.8 GFl/s
+ time: 9.53549 ms memory_bandwidth: 512.067 GB/s flops: 13848.8 GFl/s
+ time: 9.53446 ms memory_bandwidth: 512.122 GB/s flops: 13850.3 GFl/s
+ time: 9.53446 ms memory_bandwidth: 512.122 GB/s flops: 13850.3 GFl/s
+ time: 9.53139 ms memory_bandwidth: 512.287 GB/s flops: 13854.7 GFl/s
+ time: 9.53651 ms memory_bandwidth: 512.012 GB/s flops: 13847.3 GFl/s
+ time: 9.52627 ms memory_bandwidth: 512.563 GB/s flops: 13862.2 GFl/s
+ time: 9.52832 ms memory_bandwidth: 512.453 GB/s flops: 13859.2 GFl/s
+ time: 9.53549 ms memory_bandwidth: 512.067 GB/s flops: 13848.8 GFl/s
+ time: 9.53344 ms memory_bandwidth: 512.177 GB/s flops: 13851.8 GFl/s
+ time: 9.5273 ms memory_bandwidth: 512.508 GB/s flops: 13860.7 GFl/s
+ time: 9.47302 ms memory_bandwidth: 515.444 GB/s flops: 13940.1 GFl/s
+ time: 9.37882 ms memory_bandwidth: 520.621 GB/s flops: 14080.1 GFl/s
+ time: 9.37574 ms memory_bandwidth: 520.792 GB/s flops: 14084.8 GFl/s
+ time: 9.37984 ms memory_bandwidth: 520.565 GB/s flops: 14078.6 GFl/s
+ time: 9.38598 ms memory_bandwidth: 520.224 GB/s flops: 14069.4 GFl/s
+ time: 9.38906 ms memory_bandwidth: 520.054 GB/s flops: 14064.8 GFl/s
+ time: 9.38701 ms memory_bandwidth: 520.167 GB/s flops: 14067.9 GFl/s
+ time: 9.37779 ms memory_bandwidth: 520.678 GB/s flops: 14081.7 GFl/s
+ time: 9.38086 ms memory_bandwidth: 520.508 GB/s flops: 14077.1 GFl/s
+ time: 9.38803 ms memory_bandwidth: 520.11 GB/s flops: 14066.3 GFl/s
+ time: 9.38906 ms memory_bandwidth: 520.054 GB/s flops: 14064.8 GFl/s
+ time: 9.38394 ms memory_bandwidth: 520.337 GB/s flops: 14072.5 GFl/s
+ time: 9.37677 ms memory_bandwidth: 520.735 GB/s flops: 14083.2 GFl/s
+ time: 9.38598 ms memory_bandwidth: 520.224 GB/s flops: 14069.4 GFl/s
+ time: 9.3952 ms memory_bandwidth: 519.714 GB/s flops: 14055.6 GFl/s
+ time: 9.40544 ms memory_bandwidth: 519.148 GB/s flops: 14040.3 GFl/s
+ time: 9.3993 ms memory_bandwidth: 519.487 GB/s flops: 14049.5 GFl/s
+ time: 9.40237 ms memory_bandwidth: 519.317 GB/s flops: 14044.9 GFl/s
+ time: 9.40646 ms memory_bandwidth: 519.091 GB/s flops: 14038.8 GFl/s
+ time: 9.40749 ms memory_bandwidth: 519.035 GB/s flops: 14037.2 GFl/s
+ time: 9.39827 ms memory_bandwidth: 519.544 GB/s flops: 14051 GFl/s
+ time: 9.41466 ms memory_bandwidth: 518.64 GB/s flops: 14026.5 GFl/s
+ time: 9.40237 ms memory_bandwidth: 519.317 GB/s flops: 14044.9 GFl/s
+ time: 9.40954 ms memory_bandwidth: 518.922 GB/s flops: 14034.2 GFl/s
+ time: 9.40749 ms memory_bandwidth: 519.035 GB/s flops: 14037.2 GFl/s
+ time: 9.41056 ms memory_bandwidth: 518.865 GB/s flops: 14032.6 GFl/s
+[AVG] flops_intensity: 25.1875 Fl/B  memory_bandwidth: 524.578 GB/s  flops: 14187.1 GFl/s
+[MEDIAN] flops_intensity: 25.1875 Fl/B  memory_bandwidth: 519.317 GB/s  flops: 14044.9 GFl/s
+[MAX] flops_intensity: 25.1875 Fl/B  memory_bandwidth: 585.867 GB/s  flops: 15844.7 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 30.1875 Fl/B
+DataMoved: 5000 MB
+ time: 9.9744 ms memory_bandwidth: 489.534 GB/s flops: 15867.6 GFl/s
+ time: 9.93075 ms memory_bandwidth: 491.686 GB/s flops: 15937.3 GFl/s
+ time: 10.0127 ms memory_bandwidth: 487.663 GB/s flops: 15806.9 GFl/s
+ time: 10.0608 ms memory_bandwidth: 485.33 GB/s flops: 15731.3 GFl/s
+ time: 10.367 ms memory_bandwidth: 470.997 GB/s flops: 15266.7 GFl/s
+ time: 10.7428 ms memory_bandwidth: 454.52 GB/s flops: 14732.6 GFl/s
+ time: 10.9466 ms memory_bandwidth: 446.059 GB/s flops: 14458.4 GFl/s
+ time: 11.1872 ms memory_bandwidth: 436.465 GB/s flops: 14147.4 GFl/s
+ time: 11.1872 ms memory_bandwidth: 436.464 GB/s flops: 14147.4 GFl/s
+ time: 11.1811 ms memory_bandwidth: 436.704 GB/s flops: 14155.1 GFl/s
+ time: 11.1821 ms memory_bandwidth: 436.664 GB/s flops: 14153.8 GFl/s
+ time: 11.1841 ms memory_bandwidth: 436.584 GB/s flops: 14151.3 GFl/s
+ time: 11.1852 ms memory_bandwidth: 436.544 GB/s flops: 14150 GFl/s
+ time: 11.1821 ms memory_bandwidth: 436.664 GB/s flops: 14153.8 GFl/s
+ time: 11.1759 ms memory_bandwidth: 436.904 GB/s flops: 14161.6 GFl/s
+ time: 11.1841 ms memory_bandwidth: 436.584 GB/s flops: 14151.3 GFl/s
+ time: 11.1985 ms memory_bandwidth: 436.025 GB/s flops: 14133.1 GFl/s
+ time: 11.1985 ms memory_bandwidth: 436.025 GB/s flops: 14133.1 GFl/s
+ time: 11.1913 ms memory_bandwidth: 436.304 GB/s flops: 14142.2 GFl/s
+ time: 11.05 ms memory_bandwidth: 441.884 GB/s flops: 14323 GFl/s
+ time: 11.0244 ms memory_bandwidth: 442.91 GB/s flops: 14356.3 GFl/s
+ time: 11.0172 ms memory_bandwidth: 443.198 GB/s flops: 14365.6 GFl/s
+ time: 11.0193 ms memory_bandwidth: 443.116 GB/s flops: 14363 GFl/s
+ time: 11.0131 ms memory_bandwidth: 443.363 GB/s flops: 14371 GFl/s
+ time: 11.0193 ms memory_bandwidth: 443.116 GB/s flops: 14363 GFl/s
+ time: 10.9701 ms memory_bandwidth: 445.101 GB/s flops: 14427.3 GFl/s
+ time: 10.9681 ms memory_bandwidth: 445.185 GB/s flops: 14430 GFl/s
+ time: 10.9609 ms memory_bandwidth: 445.476 GB/s flops: 14439.5 GFl/s
+ time: 10.9619 ms memory_bandwidth: 445.434 GB/s flops: 14438.1 GFl/s
+ time: 10.9722 ms memory_bandwidth: 445.018 GB/s flops: 14424.6 GFl/s
+ time: 10.966 ms memory_bandwidth: 445.268 GB/s flops: 14432.7 GFl/s
+ time: 10.9599 ms memory_bandwidth: 445.517 GB/s flops: 14440.8 GFl/s
+ time: 10.9711 ms memory_bandwidth: 445.06 GB/s flops: 14426 GFl/s
+ time: 10.965 ms memory_bandwidth: 445.309 GB/s flops: 14434.1 GFl/s
+ time: 10.9783 ms memory_bandwidth: 444.769 GB/s flops: 14416.6 GFl/s
+ time: 10.9742 ms memory_bandwidth: 444.935 GB/s flops: 14421.9 GFl/s
+ time: 10.965 ms memory_bandwidth: 445.309 GB/s flops: 14434.1 GFl/s
+ time: 10.9578 ms memory_bandwidth: 445.601 GB/s flops: 14443.5 GFl/s
+ time: 10.967 ms memory_bandwidth: 445.226 GB/s flops: 14431.4 GFl/s
+ time: 10.9732 ms memory_bandwidth: 444.977 GB/s flops: 14423.3 GFl/s
+ time: 10.9701 ms memory_bandwidth: 445.101 GB/s flops: 14427.3 GFl/s
+ time: 10.9619 ms memory_bandwidth: 445.434 GB/s flops: 14438.1 GFl/s
+ time: 10.967 ms memory_bandwidth: 445.226 GB/s flops: 14431.4 GFl/s
+ time: 10.9681 ms memory_bandwidth: 445.185 GB/s flops: 14430 GFl/s
+ time: 10.9814 ms memory_bandwidth: 444.645 GB/s flops: 14412.5 GFl/s
+ time: 10.9711 ms memory_bandwidth: 445.06 GB/s flops: 14426 GFl/s
+ time: 10.9793 ms memory_bandwidth: 444.728 GB/s flops: 14415.2 GFl/s
+ time: 10.9691 ms memory_bandwidth: 445.143 GB/s flops: 14428.7 GFl/s
+ time: 10.9875 ms memory_bandwidth: 444.396 GB/s flops: 14404.5 GFl/s
+ time: 10.9732 ms memory_bandwidth: 444.977 GB/s flops: 14423.3 GFl/s
+[AVG] flops_intensity: 30.1875 Fl/B  memory_bandwidth: 446.988 GB/s  flops: 14488.5 GFl/s
+[MEDIAN] flops_intensity: 30.1875 Fl/B  memory_bandwidth: 444.998 GB/s  flops: 14424 GFl/s
+[MAX] flops_intensity: 30.1875 Fl/B  memory_bandwidth: 491.686 GB/s  flops: 15937.3 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 35.1875 Fl/B
+DataMoved: 5000 MB
+ time: 11.5698 ms memory_bandwidth: 422.03 GB/s flops: 15945.3 GFl/s
+ time: 11.5098 ms memory_bandwidth: 424.232 GB/s flops: 16028.5 GFl/s
+ time: 11.5087 ms memory_bandwidth: 424.27 GB/s flops: 16029.9 GFl/s
+ time: 11.7289 ms memory_bandwidth: 416.306 GB/s flops: 15729 GFl/s
+ time: 12.2092 ms memory_bandwidth: 399.931 GB/s flops: 15110.3 GFl/s
+ time: 12.4989 ms memory_bandwidth: 390.658 GB/s flops: 14760 GFl/s
+ time: 12.8563 ms memory_bandwidth: 379.799 GB/s flops: 14349.7 GFl/s
+ time: 12.8624 ms memory_bandwidth: 379.618 GB/s flops: 14342.8 GFl/s
+ time: 12.8666 ms memory_bandwidth: 379.496 GB/s flops: 14338.2 GFl/s
+ time: 12.8686 ms memory_bandwidth: 379.436 GB/s flops: 14336 GFl/s
+ time: 12.8748 ms memory_bandwidth: 379.255 GB/s flops: 14329.1 GFl/s
+ time: 12.8829 ms memory_bandwidth: 379.014 GB/s flops: 14320 GFl/s
+ time: 12.8829 ms memory_bandwidth: 379.014 GB/s flops: 14320 GFl/s
+ time: 12.8748 ms memory_bandwidth: 379.255 GB/s flops: 14329.1 GFl/s
+ time: 12.8655 ms memory_bandwidth: 379.527 GB/s flops: 14339.4 GFl/s
+ time: 12.5901 ms memory_bandwidth: 387.83 GB/s flops: 14653.1 GFl/s
+ time: 12.5891 ms memory_bandwidth: 387.862 GB/s flops: 14654.3 GFl/s
+ time: 12.5932 ms memory_bandwidth: 387.736 GB/s flops: 14649.5 GFl/s
+ time: 12.585 ms memory_bandwidth: 387.988 GB/s flops: 14659.1 GFl/s
+ time: 12.5768 ms memory_bandwidth: 388.241 GB/s flops: 14668.6 GFl/s
+ time: 12.587 ms memory_bandwidth: 387.925 GB/s flops: 14656.7 GFl/s
+ time: 12.5809 ms memory_bandwidth: 388.114 GB/s flops: 14663.8 GFl/s
+ time: 12.5788 ms memory_bandwidth: 388.177 GB/s flops: 14666.2 GFl/s
+ time: 12.5757 ms memory_bandwidth: 388.272 GB/s flops: 14669.8 GFl/s
+ time: 12.5798 ms memory_bandwidth: 388.146 GB/s flops: 14665 GFl/s
+ time: 12.5768 ms memory_bandwidth: 388.241 GB/s flops: 14668.6 GFl/s
+ time: 12.5747 ms memory_bandwidth: 388.304 GB/s flops: 14671 GFl/s
+ time: 12.5778 ms memory_bandwidth: 388.209 GB/s flops: 14667.4 GFl/s
+ time: 12.5788 ms memory_bandwidth: 388.177 GB/s flops: 14666.2 GFl/s
+ time: 12.5737 ms memory_bandwidth: 388.335 GB/s flops: 14672.2 GFl/s
+ time: 12.5706 ms memory_bandwidth: 388.43 GB/s flops: 14675.8 GFl/s
+ time: 12.5788 ms memory_bandwidth: 388.177 GB/s flops: 14666.2 GFl/s
+ time: 12.5809 ms memory_bandwidth: 388.114 GB/s flops: 14663.8 GFl/s
+ time: 12.5727 ms memory_bandwidth: 388.367 GB/s flops: 14673.4 GFl/s
+ time: 12.5809 ms memory_bandwidth: 388.114 GB/s flops: 14663.8 GFl/s
+ time: 12.5757 ms memory_bandwidth: 388.272 GB/s flops: 14669.8 GFl/s
+ time: 12.5788 ms memory_bandwidth: 388.177 GB/s flops: 14666.2 GFl/s
+ time: 12.5778 ms memory_bandwidth: 388.209 GB/s flops: 14667.4 GFl/s
+ time: 12.5809 ms memory_bandwidth: 388.114 GB/s flops: 14663.8 GFl/s
+ time: 12.587 ms memory_bandwidth: 387.925 GB/s flops: 14656.7 GFl/s
+ time: 12.5798 ms memory_bandwidth: 388.146 GB/s flops: 14665 GFl/s
+ time: 12.585 ms memory_bandwidth: 387.988 GB/s flops: 14659.1 GFl/s
+ time: 12.5757 ms memory_bandwidth: 388.272 GB/s flops: 14669.8 GFl/s
+ time: 12.5768 ms memory_bandwidth: 388.241 GB/s flops: 14668.6 GFl/s
+ time: 12.5839 ms memory_bandwidth: 388.02 GB/s flops: 14660.3 GFl/s
+ time: 12.5757 ms memory_bandwidth: 388.272 GB/s flops: 14669.8 GFl/s
+ time: 12.5757 ms memory_bandwidth: 388.272 GB/s flops: 14669.8 GFl/s
+ time: 12.5706 ms memory_bandwidth: 388.43 GB/s flops: 14675.8 GFl/s
+ time: 12.5747 ms memory_bandwidth: 388.304 GB/s flops: 14671 GFl/s
+ time: 12.5737 ms memory_bandwidth: 388.336 GB/s flops: 14672.2 GFl/s
+[AVG] flops_intensity: 35.1875 Fl/B  memory_bandwidth: 389.552 GB/s  flops: 14718.2 GFl/s
+[MEDIAN] flops_intensity: 35.1875 Fl/B  memory_bandwidth: 388.177 GB/s  flops: 14666.2 GFl/s
+[MAX] flops_intensity: 35.1875 Fl/B  memory_bandwidth: 424.27 GB/s  flops: 16029.9 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 40.1875 Fl/B
+DataMoved: 5000 MB
+ time: 13.3003 ms memory_bandwidth: 367.12 GB/s flops: 15841.6 GFl/s
+ time: 13.2444 ms memory_bandwidth: 368.67 GB/s flops: 15908.5 GFl/s
+ time: 13.486 ms memory_bandwidth: 362.064 GB/s flops: 15623.4 GFl/s
+ time: 13.7144 ms memory_bandwidth: 356.035 GB/s flops: 15363.2 GFl/s
+ time: 14.2336 ms memory_bandwidth: 343.048 GB/s flops: 14802.9 GFl/s
+ time: 14.4794 ms memory_bandwidth: 337.226 GB/s flops: 14551.6 GFl/s
+ time: 14.5428 ms memory_bandwidth: 335.754 GB/s flops: 14488.1 GFl/s
+ time: 14.5295 ms memory_bandwidth: 336.061 GB/s flops: 14501.4 GFl/s
+ time: 14.4855 ms memory_bandwidth: 337.083 GB/s flops: 14545.5 GFl/s
+ time: 14.4722 ms memory_bandwidth: 337.393 GB/s flops: 14558.8 GFl/s
+ time: 14.4732 ms memory_bandwidth: 337.369 GB/s flops: 14557.8 GFl/s
+ time: 14.4681 ms memory_bandwidth: 337.488 GB/s flops: 14563 GFl/s
+ time: 14.4701 ms memory_bandwidth: 337.44 GB/s flops: 14560.9 GFl/s
+ time: 14.4589 ms memory_bandwidth: 337.703 GB/s flops: 14572.2 GFl/s
+ time: 14.464 ms memory_bandwidth: 337.584 GB/s flops: 14567.1 GFl/s
+ time: 14.4916 ms memory_bandwidth: 336.94 GB/s flops: 14539.3 GFl/s
+ time: 14.464 ms memory_bandwidth: 337.584 GB/s flops: 14567.1 GFl/s
+ time: 14.4353 ms memory_bandwidth: 338.255 GB/s flops: 14596 GFl/s
+ time: 14.3247 ms memory_bandwidth: 340.866 GB/s flops: 14708.7 GFl/s
+ time: 14.3299 ms memory_bandwidth: 340.744 GB/s flops: 14703.4 GFl/s
+ time: 14.3268 ms memory_bandwidth: 340.818 GB/s flops: 14706.6 GFl/s
+ time: 14.3206 ms memory_bandwidth: 340.963 GB/s flops: 14712.9 GFl/s
+ time: 14.3247 ms memory_bandwidth: 340.866 GB/s flops: 14708.7 GFl/s
+ time: 14.3186 ms memory_bandwidth: 341.012 GB/s flops: 14715 GFl/s
+ time: 14.3165 ms memory_bandwidth: 341.061 GB/s flops: 14717.1 GFl/s
+ time: 14.3145 ms memory_bandwidth: 341.11 GB/s flops: 14719.2 GFl/s
+ time: 14.336 ms memory_bandwidth: 340.598 GB/s flops: 14697.1 GFl/s
+ time: 14.3811 ms memory_bandwidth: 339.531 GB/s flops: 14651.1 GFl/s
+ time: 14.3749 ms memory_bandwidth: 339.676 GB/s flops: 14657.4 GFl/s
+ time: 14.38 ms memory_bandwidth: 339.555 GB/s flops: 14652.1 GFl/s
+ time: 14.3852 ms memory_bandwidth: 339.434 GB/s flops: 14646.9 GFl/s
+ time: 14.3841 ms memory_bandwidth: 339.458 GB/s flops: 14648 GFl/s
+ time: 14.3841 ms memory_bandwidth: 339.459 GB/s flops: 14648 GFl/s
+ time: 14.3892 ms memory_bandwidth: 339.338 GB/s flops: 14642.8 GFl/s
+ time: 14.3841 ms memory_bandwidth: 339.458 GB/s flops: 14648 GFl/s
+ time: 14.3862 ms memory_bandwidth: 339.41 GB/s flops: 14645.9 GFl/s
+ time: 14.377 ms memory_bandwidth: 339.628 GB/s flops: 14655.3 GFl/s
+ time: 14.3882 ms memory_bandwidth: 339.362 GB/s flops: 14643.8 GFl/s
+ time: 14.3882 ms memory_bandwidth: 339.362 GB/s flops: 14643.8 GFl/s
+ time: 14.3892 ms memory_bandwidth: 339.338 GB/s flops: 14642.8 GFl/s
+ time: 14.377 ms memory_bandwidth: 339.628 GB/s flops: 14655.3 GFl/s
+ time: 14.379 ms memory_bandwidth: 339.579 GB/s flops: 14653.2 GFl/s
+ time: 14.3811 ms memory_bandwidth: 339.531 GB/s flops: 14651.1 GFl/s
+ time: 14.3862 ms memory_bandwidth: 339.41 GB/s flops: 14645.9 GFl/s
+ time: 14.3852 ms memory_bandwidth: 339.434 GB/s flops: 14646.9 GFl/s
+ time: 14.3841 ms memory_bandwidth: 339.458 GB/s flops: 14648 GFl/s
+ time: 14.379 ms memory_bandwidth: 339.579 GB/s flops: 14653.2 GFl/s
+ time: 14.3821 ms memory_bandwidth: 339.507 GB/s flops: 14650.1 GFl/s
+ time: 14.3862 ms memory_bandwidth: 339.41 GB/s flops: 14645.9 GFl/s
+ time: 14.3903 ms memory_bandwidth: 339.313 GB/s flops: 14641.7 GFl/s
+[AVG] flops_intensity: 40.1875 Fl/B  memory_bandwidth: 341.134 GB/s  flops: 14720.3 GFl/s
+[MEDIAN] flops_intensity: 40.1875 Fl/B  memory_bandwidth: 339.458 GB/s  flops: 14648 GFl/s
+[MAX] flops_intensity: 40.1875 Fl/B  memory_bandwidth: 368.67 GB/s  flops: 15908.5 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 45.1875 Fl/B
+DataMoved: 5000 MB
+ time: 14.7774 ms memory_bandwidth: 330.424 GB/s flops: 16032.1 GFl/s
+ time: 14.7036 ms memory_bandwidth: 332.082 GB/s flops: 16112.5 GFl/s
+ time: 14.8398 ms memory_bandwidth: 329.035 GB/s flops: 15964.7 GFl/s
+ time: 15.4368 ms memory_bandwidth: 316.31 GB/s flops: 15347.3 GFl/s
+ time: 15.8106 ms memory_bandwidth: 308.832 GB/s flops: 14984.5 GFl/s
+ time: 15.9201 ms memory_bandwidth: 306.707 GB/s flops: 14881.3 GFl/s
+ time: 15.916 ms memory_bandwidth: 306.786 GB/s flops: 14885.2 GFl/s
+ time: 15.9181 ms memory_bandwidth: 306.746 GB/s flops: 14883.2 GFl/s
+ time: 15.9181 ms memory_bandwidth: 306.746 GB/s flops: 14883.2 GFl/s
+ time: 15.9242 ms memory_bandwidth: 306.628 GB/s flops: 14877.5 GFl/s
+ time: 15.915 ms memory_bandwidth: 306.806 GB/s flops: 14886.1 GFl/s
+ time: 15.9191 ms memory_bandwidth: 306.727 GB/s flops: 14882.3 GFl/s
+ time: 15.916 ms memory_bandwidth: 306.786 GB/s flops: 14885.2 GFl/s
+ time: 15.9201 ms memory_bandwidth: 306.707 GB/s flops: 14881.3 GFl/s
+ time: 15.9201 ms memory_bandwidth: 306.707 GB/s flops: 14881.3 GFl/s
+ time: 15.9232 ms memory_bandwidth: 306.648 GB/s flops: 14878.5 GFl/s
+ time: 15.9222 ms memory_bandwidth: 306.667 GB/s flops: 14879.4 GFl/s
+ time: 15.916 ms memory_bandwidth: 306.786 GB/s flops: 14885.2 GFl/s
+ time: 15.9283 ms memory_bandwidth: 306.549 GB/s flops: 14873.7 GFl/s
+ time: 15.9242 ms memory_bandwidth: 306.629 GB/s flops: 14877.5 GFl/s
+ time: 15.9867 ms memory_bandwidth: 305.43 GB/s flops: 14819.4 GFl/s
+ time: 15.9836 ms memory_bandwidth: 305.489 GB/s flops: 14822.2 GFl/s
+ time: 15.9078 ms memory_bandwidth: 306.944 GB/s flops: 14892.8 GFl/s
+ time: 15.8403 ms memory_bandwidth: 308.253 GB/s flops: 14956.4 GFl/s
+ time: 15.83 ms memory_bandwidth: 308.453 GB/s flops: 14966 GFl/s
+ time: 15.8269 ms memory_bandwidth: 308.513 GB/s flops: 14968.9 GFl/s
+ time: 15.831 ms memory_bandwidth: 308.433 GB/s flops: 14965.1 GFl/s
+ time: 15.8351 ms memory_bandwidth: 308.353 GB/s flops: 14961.2 GFl/s
+ time: 15.8259 ms memory_bandwidth: 308.533 GB/s flops: 14969.9 GFl/s
+ time: 15.8239 ms memory_bandwidth: 308.573 GB/s flops: 14971.9 GFl/s
+ time: 15.8208 ms memory_bandwidth: 308.632 GB/s flops: 14974.8 GFl/s
+ time: 15.8259 ms memory_bandwidth: 308.533 GB/s flops: 14969.9 GFl/s
+ time: 15.8218 ms memory_bandwidth: 308.612 GB/s flops: 14973.8 GFl/s
+ time: 15.8208 ms memory_bandwidth: 308.632 GB/s flops: 14974.8 GFl/s
+ time: 15.8259 ms memory_bandwidth: 308.533 GB/s flops: 14969.9 GFl/s
+ time: 15.8238 ms memory_bandwidth: 308.573 GB/s flops: 14971.9 GFl/s
+ time: 15.829 ms memory_bandwidth: 308.473 GB/s flops: 14967 GFl/s
+ time: 15.8218 ms memory_bandwidth: 308.612 GB/s flops: 14973.8 GFl/s
+ time: 15.8249 ms memory_bandwidth: 308.553 GB/s flops: 14970.9 GFl/s
+ time: 15.8269 ms memory_bandwidth: 308.513 GB/s flops: 14968.9 GFl/s
+ time: 15.8188 ms memory_bandwidth: 308.672 GB/s flops: 14976.7 GFl/s
+ time: 15.8147 ms memory_bandwidth: 308.752 GB/s flops: 14980.6 GFl/s
+ time: 15.8218 ms memory_bandwidth: 308.612 GB/s flops: 14973.8 GFl/s
+ time: 15.8249 ms memory_bandwidth: 308.553 GB/s flops: 14970.9 GFl/s
+ time: 15.8136 ms memory_bandwidth: 308.772 GB/s flops: 14981.5 GFl/s
+ time: 15.8249 ms memory_bandwidth: 308.553 GB/s flops: 14970.9 GFl/s
+ time: 15.8167 ms memory_bandwidth: 308.712 GB/s flops: 14978.6 GFl/s
+ time: 15.8136 ms memory_bandwidth: 308.772 GB/s flops: 14981.5 GFl/s
+ time: 15.831 ms memory_bandwidth: 308.433 GB/s flops: 14965.1 GFl/s
+ time: 15.8208 ms memory_bandwidth: 308.632 GB/s flops: 14974.8 GFl/s
+[AVG] flops_intensity: 45.1875 Fl/B  memory_bandwidth: 309.328 GB/s  flops: 15008.5 GFl/s
+[MEDIAN] flops_intensity: 45.1875 Fl/B  memory_bandwidth: 308.513 GB/s  flops: 14968.9 GFl/s
+[MAX] flops_intensity: 45.1875 Fl/B  memory_bandwidth: 332.082 GB/s  flops: 16112.5 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 50.1875 Fl/B
+DataMoved: 5000 MB
+ time: 16.393 ms memory_bandwidth: 297.86 GB/s flops: 16051.2 GFl/s
+ time: 16.3656 ms memory_bandwidth: 298.359 GB/s flops: 16078.1 GFl/s
+ time: 16.812 ms memory_bandwidth: 290.436 GB/s flops: 15651.1 GFl/s
+ time: 17.2534 ms memory_bandwidth: 283.006 GB/s flops: 15250.8 GFl/s
+ time: 17.5882 ms memory_bandwidth: 277.618 GB/s flops: 14960.4 GFl/s
+ time: 17.5872 ms memory_bandwidth: 277.634 GB/s flops: 14961.3 GFl/s
+ time: 17.5862 ms memory_bandwidth: 277.651 GB/s flops: 14962.2 GFl/s
+ time: 17.583 ms memory_bandwidth: 277.7 GB/s flops: 14964.8 GFl/s
+ time: 17.5841 ms memory_bandwidth: 277.683 GB/s flops: 14963.9 GFl/s
+ time: 17.5831 ms memory_bandwidth: 277.7 GB/s flops: 14964.8 GFl/s
+ time: 17.5821 ms memory_bandwidth: 277.715 GB/s flops: 14965.6 GFl/s
+ time: 17.5841 ms memory_bandwidth: 277.683 GB/s flops: 14963.9 GFl/s
+ time: 17.5841 ms memory_bandwidth: 277.683 GB/s flops: 14963.9 GFl/s
+ time: 17.5821 ms memory_bandwidth: 277.715 GB/s flops: 14965.6 GFl/s
+ time: 17.4203 ms memory_bandwidth: 280.295 GB/s flops: 15104.6 GFl/s
+ time: 17.4131 ms memory_bandwidth: 280.41 GB/s flops: 15110.8 GFl/s
+ time: 17.4193 ms memory_bandwidth: 280.311 GB/s flops: 15105.5 GFl/s
+ time: 17.4162 ms memory_bandwidth: 280.361 GB/s flops: 15108.2 GFl/s
+ time: 17.408 ms memory_bandwidth: 280.492 GB/s flops: 15115.3 GFl/s
+ time: 17.409 ms memory_bandwidth: 280.476 GB/s flops: 15114.4 GFl/s
+ time: 17.4111 ms memory_bandwidth: 280.443 GB/s flops: 15112.6 GFl/s
+ time: 17.4561 ms memory_bandwidth: 279.719 GB/s flops: 15073.6 GFl/s
+ time: 17.4868 ms memory_bandwidth: 279.228 GB/s flops: 15047.1 GFl/s
+ time: 17.4971 ms memory_bandwidth: 279.064 GB/s flops: 15038.3 GFl/s
+ time: 17.4971 ms memory_bandwidth: 279.064 GB/s flops: 15038.3 GFl/s
+ time: 17.5002 ms memory_bandwidth: 279.015 GB/s flops: 15035.7 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.4991 ms memory_bandwidth: 279.032 GB/s flops: 15036.6 GFl/s
+ time: 17.4991 ms memory_bandwidth: 279.032 GB/s flops: 15036.6 GFl/s
+ time: 17.4981 ms memory_bandwidth: 279.048 GB/s flops: 15037.5 GFl/s
+ time: 17.5002 ms memory_bandwidth: 279.015 GB/s flops: 15035.7 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.4991 ms memory_bandwidth: 279.032 GB/s flops: 15036.6 GFl/s
+ time: 17.5002 ms memory_bandwidth: 279.015 GB/s flops: 15035.7 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.4971 ms memory_bandwidth: 279.064 GB/s flops: 15038.3 GFl/s
+ time: 17.5001 ms memory_bandwidth: 279.016 GB/s flops: 15035.7 GFl/s
+ time: 17.5022 ms memory_bandwidth: 278.983 GB/s flops: 15033.9 GFl/s
+ time: 17.5022 ms memory_bandwidth: 278.983 GB/s flops: 15033.9 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.5002 ms memory_bandwidth: 279.015 GB/s flops: 15035.7 GFl/s
+ time: 17.4991 ms memory_bandwidth: 279.032 GB/s flops: 15036.6 GFl/s
+ time: 17.4991 ms memory_bandwidth: 279.032 GB/s flops: 15036.6 GFl/s
+ time: 17.4981 ms memory_bandwidth: 279.048 GB/s flops: 15037.5 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.5002 ms memory_bandwidth: 279.015 GB/s flops: 15035.7 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.5012 ms memory_bandwidth: 278.999 GB/s flops: 15034.8 GFl/s
+ time: 17.5032 ms memory_bandwidth: 278.966 GB/s flops: 15033.1 GFl/s
+ time: 17.5032 ms memory_bandwidth: 278.966 GB/s flops: 15033.1 GFl/s
+[AVG] flops_intensity: 50.1875 Fl/B  memory_bandwidth: 280.032 GB/s  flops: 15090.5 GFl/s
+[MEDIAN] flops_intensity: 50.1875 Fl/B  memory_bandwidth: 279.015 GB/s  flops: 15035.7 GFl/s
+[MAX] flops_intensity: 50.1875 Fl/B  memory_bandwidth: 298.359 GB/s  flops: 16078.1 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 62.6875 Fl/B
+DataMoved: 5000 MB
+ time: 20.3353 ms memory_bandwidth: 240.115 GB/s flops: 16162.2 GFl/s
+ time: 20.3807 ms memory_bandwidth: 239.581 GB/s flops: 16126.2 GFl/s
+ time: 20.9172 ms memory_bandwidth: 233.435 GB/s flops: 15712.5 GFl/s
+ time: 21.5132 ms memory_bandwidth: 226.968 GB/s flops: 15277.3 GFl/s
+ time: 21.6474 ms memory_bandwidth: 225.562 GB/s flops: 15182.6 GFl/s
+ time: 21.6504 ms memory_bandwidth: 225.53 GB/s flops: 15180.4 GFl/s
+ time: 21.6504 ms memory_bandwidth: 225.53 GB/s flops: 15180.4 GFl/s
+ time: 21.6494 ms memory_bandwidth: 225.54 GB/s flops: 15181.2 GFl/s
+ time: 21.6433 ms memory_bandwidth: 225.604 GB/s flops: 15185.5 GFl/s
+ time: 21.5409 ms memory_bandwidth: 226.677 GB/s flops: 15257.7 GFl/s
+ time: 21.5306 ms memory_bandwidth: 226.785 GB/s flops: 15264.9 GFl/s
+ time: 21.5368 ms memory_bandwidth: 226.72 GB/s flops: 15260.6 GFl/s
+ time: 21.5429 ms memory_bandwidth: 226.655 GB/s flops: 15256.2 GFl/s
+ time: 21.5347 ms memory_bandwidth: 226.741 GB/s flops: 15262 GFl/s
+ time: 21.5327 ms memory_bandwidth: 226.763 GB/s flops: 15263.5 GFl/s
+ time: 21.5521 ms memory_bandwidth: 226.558 GB/s flops: 15249.7 GFl/s
+ time: 21.5583 ms memory_bandwidth: 226.494 GB/s flops: 15245.3 GFl/s
+ time: 21.5511 ms memory_bandwidth: 226.569 GB/s flops: 15250.4 GFl/s
+ time: 21.5695 ms memory_bandwidth: 226.375 GB/s flops: 15237.4 GFl/s
+ time: 21.5511 ms memory_bandwidth: 226.569 GB/s flops: 15250.4 GFl/s
+ time: 21.5562 ms memory_bandwidth: 226.515 GB/s flops: 15246.8 GFl/s
+ time: 21.5491 ms memory_bandwidth: 226.591 GB/s flops: 15251.9 GFl/s
+ time: 21.5449 ms memory_bandwidth: 226.634 GB/s flops: 15254.8 GFl/s
+ time: 21.5603 ms memory_bandwidth: 226.472 GB/s flops: 15243.9 GFl/s
+ time: 21.5491 ms memory_bandwidth: 226.591 GB/s flops: 15251.9 GFl/s
+ time: 21.5542 ms memory_bandwidth: 226.537 GB/s flops: 15248.2 GFl/s
+ time: 21.5501 ms memory_bandwidth: 226.58 GB/s flops: 15251.1 GFl/s
+ time: 21.5634 ms memory_bandwidth: 226.44 GB/s flops: 15241.7 GFl/s
+ time: 21.5501 ms memory_bandwidth: 226.58 GB/s flops: 15251.1 GFl/s
+ time: 21.5501 ms memory_bandwidth: 226.58 GB/s flops: 15251.1 GFl/s
+ time: 21.5429 ms memory_bandwidth: 226.655 GB/s flops: 15256.2 GFl/s
+ time: 21.5532 ms memory_bandwidth: 226.547 GB/s flops: 15249 GFl/s
+ time: 21.548 ms memory_bandwidth: 226.601 GB/s flops: 15252.6 GFl/s
+ time: 21.5511 ms memory_bandwidth: 226.569 GB/s flops: 15250.4 GFl/s
+ time: 21.5511 ms memory_bandwidth: 226.569 GB/s flops: 15250.4 GFl/s
+ time: 21.5439 ms memory_bandwidth: 226.644 GB/s flops: 15255.5 GFl/s
+ time: 21.548 ms memory_bandwidth: 226.602 GB/s flops: 15252.6 GFl/s
+ time: 21.5439 ms memory_bandwidth: 226.644 GB/s flops: 15255.5 GFl/s
+ time: 21.5501 ms memory_bandwidth: 226.58 GB/s flops: 15251.1 GFl/s
+ time: 21.547 ms memory_bandwidth: 226.612 GB/s flops: 15253.3 GFl/s
+ time: 21.5429 ms memory_bandwidth: 226.655 GB/s flops: 15256.2 GFl/s
+ time: 21.5388 ms memory_bandwidth: 226.698 GB/s flops: 15259.1 GFl/s
+ time: 21.5439 ms memory_bandwidth: 226.644 GB/s flops: 15255.5 GFl/s
+ time: 21.5521 ms memory_bandwidth: 226.559 GB/s flops: 15249.7 GFl/s
+ time: 21.551 ms memory_bandwidth: 226.57 GB/s flops: 15250.4 GFl/s
+ time: 21.5583 ms memory_bandwidth: 226.494 GB/s flops: 15245.3 GFl/s
+ time: 21.5542 ms memory_bandwidth: 226.537 GB/s flops: 15248.2 GFl/s
+ time: 21.545 ms memory_bandwidth: 226.634 GB/s flops: 15254.8 GFl/s
+ time: 21.5491 ms memory_bandwidth: 226.591 GB/s flops: 15251.9 GFl/s
+ time: 21.548 ms memory_bandwidth: 226.601 GB/s flops: 15252.6 GFl/s
+[AVG] flops_intensity: 62.6875 Fl/B  memory_bandwidth: 227.166 GB/s  flops: 15290.6 GFl/s
+[MEDIAN] flops_intensity: 62.6875 Fl/B  memory_bandwidth: 226.585 GB/s  flops: 15251.5 GFl/s
+[MAX] flops_intensity: 62.6875 Fl/B  memory_bandwidth: 240.115 GB/s  flops: 16162.2 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 125.188 Fl/B
+DataMoved: 5000 MB
+ time: 40.4616 ms memory_bandwidth: 120.678 GB/s flops: 16221.4 GFl/s
+ time: 41.2262 ms memory_bandwidth: 118.44 GB/s flops: 15920.5 GFl/s
+ time: 41.7536 ms memory_bandwidth: 116.944 GB/s flops: 15719.4 GFl/s
+ time: 41.7516 ms memory_bandwidth: 116.949 GB/s flops: 15720.2 GFl/s
+ time: 41.7567 ms memory_bandwidth: 116.935 GB/s flops: 15718.3 GFl/s
+ time: 41.7526 ms memory_bandwidth: 116.946 GB/s flops: 15719.8 GFl/s
+ time: 41.7556 ms memory_bandwidth: 116.938 GB/s flops: 15718.7 GFl/s
+ time: 41.7608 ms memory_bandwidth: 116.923 GB/s flops: 15716.7 GFl/s
+ time: 41.7577 ms memory_bandwidth: 116.932 GB/s flops: 15717.9 GFl/s
+ time: 41.9215 ms memory_bandwidth: 116.475 GB/s flops: 15656.5 GFl/s
+ time: 41.5631 ms memory_bandwidth: 117.479 GB/s flops: 15791.5 GFl/s
+ time: 41.6594 ms memory_bandwidth: 117.208 GB/s flops: 15755 GFl/s
+ time: 41.9645 ms memory_bandwidth: 116.356 GB/s flops: 15640.4 GFl/s
+ time: 41.9635 ms memory_bandwidth: 116.359 GB/s flops: 15640.8 GFl/s
+ time: 41.9645 ms memory_bandwidth: 116.356 GB/s flops: 15640.4 GFl/s
+ time: 41.9645 ms memory_bandwidth: 116.356 GB/s flops: 15640.4 GFl/s
+ time: 41.9666 ms memory_bandwidth: 116.35 GB/s flops: 15639.7 GFl/s
+ time: 41.9656 ms memory_bandwidth: 116.353 GB/s flops: 15640 GFl/s
+ time: 41.9676 ms memory_bandwidth: 116.347 GB/s flops: 15639.3 GFl/s
+ time: 41.9686 ms memory_bandwidth: 116.344 GB/s flops: 15638.9 GFl/s
+ time: 41.9645 ms memory_bandwidth: 116.356 GB/s flops: 15640.4 GFl/s
+ time: 41.9656 ms memory_bandwidth: 116.353 GB/s flops: 15640 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9604 ms memory_bandwidth: 116.367 GB/s flops: 15641.9 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9594 ms memory_bandwidth: 116.37 GB/s flops: 15642.3 GFl/s
+ time: 41.9574 ms memory_bandwidth: 116.376 GB/s flops: 15643.1 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9574 ms memory_bandwidth: 116.376 GB/s flops: 15643.1 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9676 ms memory_bandwidth: 116.347 GB/s flops: 15639.3 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9625 ms memory_bandwidth: 116.361 GB/s flops: 15641.2 GFl/s
+ time: 41.9574 ms memory_bandwidth: 116.376 GB/s flops: 15643.1 GFl/s
+ time: 41.9594 ms memory_bandwidth: 116.37 GB/s flops: 15642.3 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+ time: 41.9604 ms memory_bandwidth: 116.367 GB/s flops: 15641.9 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9584 ms memory_bandwidth: 116.373 GB/s flops: 15642.7 GFl/s
+ time: 41.9604 ms memory_bandwidth: 116.367 GB/s flops: 15642 GFl/s
+ time: 41.9615 ms memory_bandwidth: 116.364 GB/s flops: 15641.6 GFl/s
+[AVG] flops_intensity: 125.188 Fl/B  memory_bandwidth: 116.613 GB/s  flops: 15675 GFl/s
+[MEDIAN] flops_intensity: 125.188 Fl/B  memory_bandwidth: 116.367 GB/s  flops: 15641.9 GFl/s
+[MAX] flops_intensity: 125.188 Fl/B  memory_bandwidth: 120.678 GB/s  flops: 16221.4 GFl/s
+Device 0 has compute capability 7.0.
+GRID-STRIDE
+maxActiveBlocksPerSM: 16
+BlocksTotal: 1280
+SizeArray: 2500 MB
+flops_intensity: 250.188 Fl/B
+DataMoved: 5000 MB
+ time: 81.0838 ms memory_bandwidth: 60.2194 GB/s flops: 16177.1 GFl/s
+ time: 82.1094 ms memory_bandwidth: 59.4671 GB/s flops: 15975.1 GFl/s
+ time: 82.1074 ms memory_bandwidth: 59.4686 GB/s flops: 15975.5 GFl/s
+ time: 82.2047 ms memory_bandwidth: 59.3982 GB/s flops: 15956.6 GFl/s
+ time: 82.4668 ms memory_bandwidth: 59.2094 GB/s flops: 15905.8 GFl/s
+ time: 82.4443 ms memory_bandwidth: 59.2256 GB/s flops: 15910.2 GFl/s
+ time: 82.4545 ms memory_bandwidth: 59.2182 GB/s flops: 15908.2 GFl/s
+ time: 82.4474 ms memory_bandwidth: 59.2234 GB/s flops: 15909.6 GFl/s
+ time: 82.4504 ms memory_bandwidth: 59.2212 GB/s flops: 15909 GFl/s
+ time: 82.4453 ms memory_bandwidth: 59.2249 GB/s flops: 15910 GFl/s
+ time: 82.4525 ms memory_bandwidth: 59.2197 GB/s flops: 15908.6 GFl/s
+ time: 82.4484 ms memory_bandwidth: 59.2227 GB/s flops: 15909.4 GFl/s
+ time: 82.4515 ms memory_bandwidth: 59.2205 GB/s flops: 15908.8 GFl/s
+ time: 82.4617 ms memory_bandwidth: 59.2131 GB/s flops: 15906.8 GFl/s
+ time: 82.561 ms memory_bandwidth: 59.1419 GB/s flops: 15887.7 GFl/s
+ time: 82.8989 ms memory_bandwidth: 58.9008 GB/s flops: 15822.9 GFl/s
+ time: 82.901 ms memory_bandwidth: 58.8993 GB/s flops: 15822.5 GFl/s
+ time: 82.9041 ms memory_bandwidth: 58.8971 GB/s flops: 15821.9 GFl/s
+ time: 82.903 ms memory_bandwidth: 58.8979 GB/s flops: 15822.1 GFl/s
+ time: 82.9061 ms memory_bandwidth: 58.8957 GB/s flops: 15821.5 GFl/s
+ time: 82.9051 ms memory_bandwidth: 58.8964 GB/s flops: 15821.7 GFl/s
+ time: 82.9051 ms memory_bandwidth: 58.8964 GB/s flops: 15821.7 GFl/s
+ time: 82.901 ms memory_bandwidth: 58.8993 GB/s flops: 15822.5 GFl/s
+ time: 82.8989 ms memory_bandwidth: 58.9008 GB/s flops: 15822.9 GFl/s
+ time: 82.901 ms memory_bandwidth: 58.8993 GB/s flops: 15822.5 GFl/s
+ time: 82.8969 ms memory_bandwidth: 58.9022 GB/s flops: 15823.3 GFl/s
+ time: 82.8979 ms memory_bandwidth: 58.9015 GB/s flops: 15823.1 GFl/s
+ time: 82.8989 ms memory_bandwidth: 58.9008 GB/s flops: 15822.9 GFl/s
+ time: 82.8969 ms memory_bandwidth: 58.9023 GB/s flops: 15823.3 GFl/s
+ time: 82.8979 ms memory_bandwidth: 58.9015 GB/s flops: 15823.1 GFl/s
+ time: 83.0331 ms memory_bandwidth: 58.8056 GB/s flops: 15797.4 GFl/s
+ time: 82.989 ms memory_bandwidth: 58.8368 GB/s flops: 15805.7 GFl/s
+ time: 83.2676 ms memory_bandwidth: 58.64 GB/s flops: 15752.9 GFl/s
+ time: 83.2594 ms memory_bandwidth: 58.6458 GB/s flops: 15754.4 GFl/s
+ time: 83.1457 ms memory_bandwidth: 58.726 GB/s flops: 15776 GFl/s
+ time: 83.0054 ms memory_bandwidth: 58.8252 GB/s flops: 15802.6 GFl/s
+ time: 83.2635 ms memory_bandwidth: 58.6429 GB/s flops: 15753.6 GFl/s
+ time: 83.2666 ms memory_bandwidth: 58.6407 GB/s flops: 15753.1 GFl/s
+ time: 83.2666 ms memory_bandwidth: 58.6407 GB/s flops: 15753.1 GFl/s
+ time: 83.2584 ms memory_bandwidth: 58.6465 GB/s flops: 15754.6 GFl/s
+ time: 83.2584 ms memory_bandwidth: 58.6465 GB/s flops: 15754.6 GFl/s
+ time: 83.2543 ms memory_bandwidth: 58.6494 GB/s flops: 15755.4 GFl/s
+ time: 83.2481 ms memory_bandwidth: 58.6537 GB/s flops: 15756.5 GFl/s
+ time: 83.2543 ms memory_bandwidth: 58.6494 GB/s flops: 15755.4 GFl/s
+ time: 83.2502 ms memory_bandwidth: 58.6523 GB/s flops: 15756.2 GFl/s
+ time: 83.2492 ms memory_bandwidth: 58.653 GB/s flops: 15756.4 GFl/s
+ time: 83.2645 ms memory_bandwidth: 58.6422 GB/s flops: 15753.5 GFl/s
+ time: 83.2614 ms memory_bandwidth: 58.6443 GB/s flops: 15754 GFl/s
+ time: 83.2522 ms memory_bandwidth: 58.6509 GB/s flops: 15755.8 GFl/s
+ time: 83.2655 ms memory_bandwidth: 58.6415 GB/s flops: 15753.3 GFl/s
+[AVG] flops_intensity: 250.188 Fl/B  memory_bandwidth: 58.9384 GB/s  flops: 15833 GFl/s
+[MEDIAN] flops_intensity: 250.188 Fl/B  memory_bandwidth: 58.8986 GB/s  flops: 15822.3 GFl/s
+[MAX] flops_intensity: 250.188 Fl/B  memory_bandwidth: 60.2194 GB/s  flops: 16177.1 GFl/s
